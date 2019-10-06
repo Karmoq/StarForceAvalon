@@ -34,3 +34,7 @@ sysinfo.txt
 # Builds
 *.apk
 *.unitypackage
+
+# WWise
+Star Force Avalon/Assets/WwiseSettings.xml*
+Star Force Avalon/Assets/StreamingAssets/Audio/GeneratedSoundbanks*

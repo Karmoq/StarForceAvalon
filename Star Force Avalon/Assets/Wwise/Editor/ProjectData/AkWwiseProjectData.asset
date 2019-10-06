@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02a00660e3216e144bb44144ac6b604b, type: 3}
+  m_Name: AkWwiseProjectData
+  m_EditorClassIdentifier: 
+  AcousticTextureWwu:
+  - PhysicalPath: Virtual Acoustics\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: dd51f9a413bc15419d290a80acba0f70
+    GuidInternal: 
+    m_lastTime: -8586312837721547075
+    List: []
+  AuxBusWwu:
+  - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: d3cba26de4b0a242a10c8778e84f7347
+    GuidInternal: 
+    m_lastTime: -8586312837722056040
+    List: []
+  BankWwu:
+  - PhysicalPath: SoundBanks\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: cee99948f355aa43a0f240c58979bd71
+    GuidInternal: 
+    m_lastTime: -8586312837721936335
+    List: []
+  EventWwu:
+  - PhysicalPath: Events\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 754377093d87a74f86083f5d93fd2c36
+    GuidInternal: 
+    m_lastTime: -8586312837722165989
+    List: []
+  RtpcWwu:
+  - PhysicalPath: Game Parameters\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 39ca2d0e684d324590e9ad08985abb82
+    GuidInternal: 
+    m_lastTime: -8586312837722125857
+    List: []
+  StateWwu:
+  - PhysicalPath: States\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: ce80dba34de3cc45ab5806b2adee45eb
+    GuidInternal: 
+    m_lastTime: -8586312837721616895
+    List: []
+  SwitchWwu:
+  - PhysicalPath: Switches\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 4553b4c0883d4c40b7f628e451a621c2
+    GuidInternal: 
+    m_lastTime: -8586312837721586969
+    List: []
+  TriggerWwu:
+  - PhysicalPath: Triggers\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 6e1d78bbdc792f4ba6b7074941c5f35f
+    GuidInternal: 
+    m_lastTime: -8586312837721657061
+    List: []
+  ExpandedItems:
+  - /Star Force Avalon_WwiseProject
+  autoPopulateEnabled: 1
+  CurrentPluginConfig: 
