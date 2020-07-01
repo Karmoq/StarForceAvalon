@@ -1,0 +1,592 @@
+fileFormatVersion: 2
+guid: 7bff0afcf2cdd7143935330062634c5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5351356588847235435
+    second: nima_sprites_0
+  - first:
+      213: 7188737932621455799
+    second: nima_sprites_1
+  - first:
+      213: -2976269276970919377
+    second: nima_sprites_2
+  - first:
+      213: 1684299120898850689
+    second: nima_sprites_3
+  - first:
+      213: -4667917292937938717
+    second: nima_sprites_4
+  - first:
+      213: 305175402625728843
+    second: nima_sprites_5
+  - first:
+      213: 7913327992452828468
+    second: nima_sprites_6
+  - first:
+      213: -5683638199440266696
+    second: nima_sprites_7
+  - first:
+      213: 3188450859473279047
+    second: nima_sprites_8
+  - first:
+      213: 7116408872148848678
+    second: nima_sprites_9
+  - first:
+      213: 9199438337528993563
+    second: nima_sprites_10
+  - first:
+      213: -2291982332214159765
+    second: nima_sprites_11
+  - first:
+      213: 1300530724655489326
+    second: nima_sprites_12
+  - first:
+      213: 6946635548299051874
+    second: nima_sprites_13
+  - first:
+      213: -3570906936012044613
+    second: nima_sprites_14
+  - first:
+      213: -1916425617556903287
+    second: nima_sprites_15
+  - first:
+      213: -7878745445078274981
+    second: nima_sprites_16
+  - first:
+      213: 1168770461045777289
+    second: nima_sprites_17
+  - first:
+      213: -8849020554881317399
+    second: nima_sprites_18
+  - first:
+      213: -899442285358021152
+    second: nima_sprites_19
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nima_sprites_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1348
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b41dd6b5dfc3048bd98ac42fa9d64b
+      internalID: 5351356588847235435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_1
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1348
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94f876befb43d6e4b8fb90cd78c1e95b
+      internalID: 7188737932621455799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_2
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1348
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aaffda8ba71dfa44b850152b43a28c0
+      internalID: -2976269276970919377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_3
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1156
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6af1ffe67ad35e47b61b97bf26cda4f
+      internalID: 1684299120898850689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_4
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1156
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2adedbedc7ba341499eee676f8d8b3c1
+      internalID: -4667917292937938717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1156
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e82d56a7a8b8c64dbe02c4b64456b15
+      internalID: 305175402625728843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_6
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 964
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95916b408a52d2544b255d202c364c26
+      internalID: 7913327992452828468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_7
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 964
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f37252a61eaaf47beedd62726cbdcc
+      internalID: -5683638199440266696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_8
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 964
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06042d4b0fc987d4aba5f3ab1c7adbd1
+      internalID: 3188450859473279047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_9
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 772
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157c87604e5d7a9489c7e96b2b528358
+      internalID: 7116408872148848678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_10
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 772
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d2f8dff973a5c478f82ffbddb9334f
+      internalID: 9199438337528993563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_11
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 772
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 090ddccc68b258f42aa7bba98049c4c1
+      internalID: -2291982332214159765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 580
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95465a99eadca5b418df91cc0b9e1e19
+      internalID: 1300530724655489326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_13
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 580
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd87d91559f7c664ca368dda6d28dac6
+      internalID: 6946635548299051874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_14
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 580
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d009fce29aab424389882d5736382ef
+      internalID: -3570906936012044613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 388
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd6787d71ac48494a9c7c6402a64aad5
+      internalID: -1916425617556903287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_16
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 388
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d4ad5d38e770de47b4bbf7d7e65dddc
+      internalID: -7878745445078274981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_17
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 388
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4621d11d04c3649b9db3f5d0c7a5e8
+      internalID: 1168770461045777289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_18
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 196
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc2fb03c1d9fdd44b45f1a83c1b2ac4
+      internalID: -8849020554881317399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nima_sprites_19
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 196
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28b286e3d7933e245819ded127c62191
+      internalID: -899442285358021152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: f50777f835be77745bd74c73869183c7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

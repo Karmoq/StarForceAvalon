@@ -38,3 +38,8 @@ sysinfo.txt
 # WWise
 Star Force Avalon/Assets/WwiseSettings.xml*
 Star Force Avalon/Assets/StreamingAssets/Audio/GeneratedSoundbanks*
+Star Force Avalon/Assets/Wwise/*
+Star Force Avalon/Star Force Avalon_WwiseProject/.cache*
+Star Force Avalon/Star Force Avalon_WwiseProject/GeneratedSoundBanks*
+Star Force Avalon/Star Force Avalon_WwiseProject/Profiling*
+Star Force Avalon/Star Force Avalon_WwiseProject/Star Force Avalon_WwiseProject.Steve*

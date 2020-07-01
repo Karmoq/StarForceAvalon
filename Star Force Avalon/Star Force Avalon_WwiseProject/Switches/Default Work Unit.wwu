@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{049D5843-7EB0-4305-80B2-92DAD3C5C9C8}" SchemaVersion="94">
+	<Switches>
+		<WorkUnit Name="Default Work Unit" ID="{049D5843-7EB0-4305-80B2-92DAD3C5C9C8}" PersistMode="Standalone">
+			<ChildrenList>
+				<SwitchGroup Name="WeaponLevel" ID="{E1350DD1-3963-4F98-AE19-FC502535C740}">
+					<ChildrenList>
+						<Switch Name="WLevel1" ID="{DA92BBF1-9014-43CD-AC8A-298EC12431B0}"/>
+						<Switch Name="WLevel2" ID="{2D9AC82F-2D5E-4E4C-842C-D2BFF8011F14}"/>
+						<Switch Name="WLevel3" ID="{02C2EE9E-41F6-4FAD-A6C5-ADEC2F668BF8}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="SpeeUp_Status" ID="{47C2CEC0-2E62-424C-BEB3-1DB988C4251A}">
+					<ChildrenList>
+						<Switch Name="Start" ID="{AAF6F9ED-3A34-4A60-8384-F6CA3F09A7FE}"/>
+						<Switch Name="Defeat" ID="{5801A51C-14C8-4578-938B-42AC1548E778}"/>
+						<Switch Name="Loop" ID="{D2846184-D16A-4A84-A4C5-904985FF152A}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="DeepCave_Status" ID="{7B50A09F-DA25-4F77-A041-E15D2F67DD80}">
+					<ChildrenList>
+						<Switch Name="Start" ID="{9964C26D-3169-4893-9762-AE3C6E880C8B}"/>
+						<Switch Name="Defeat" ID="{A8735784-693D-4937-83FA-81AC69966AC5}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="MechaCave_Status" ID="{B7AC9C37-FE04-424B-B792-C9287C5EB297}">
+					<ChildrenList>
+						<Switch Name="Start" ID="{9B9A2FFF-7C56-4C2B-93FC-F920F6B00847}"/>
+						<Switch Name="Defeat" ID="{D8C115A7-9BAD-4868-9F36-E4F77992600E}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="Level_Progress" ID="{11B35A3A-68DC-48BA-8018-E8C21AE59E85}">
+					<ChildrenList>
+						<Switch Name="Deepcave" ID="{8C2A1F8B-0547-4D76-9A6C-A349491BD938}"/>
+						<Switch Name="Speedup" ID="{C5A87E5F-1B50-4ECB-A8DF-E6ED695DCCF5}"/>
+						<Switch Name="Mechacave" ID="{4AF22030-E6F1-43C9-9E9C-2E09B51B523D}"/>
+						<Switch Name="BossFight" ID="{E7853970-540C-4667-A4B2-28904BD3B5FF}"/>
+						<Switch Name="Credits" ID="{6A4ECFD6-67A4-464E-829B-34CD71C84C62}"/>
+					</ChildrenList>
+				</SwitchGroup>
+				<SwitchGroup Name="BossFight_Status" ID="{9975E426-2F05-4989-B1FD-D53031F19581}">
+					<ChildrenList>
+						<Switch Name="Start" ID="{E751C32A-797F-4EC9-8883-63D1C3A25959}"/>
+						<Switch Name="Defeat" ID="{49C79373-86A8-4F9C-9CF3-30D5F256ECEC}"/>
+						<Switch Name="Victory" ID="{33D700AF-6F9E-45E7-8276-0442A3B4B4CB}"/>
+					</ChildrenList>
+				</SwitchGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</Switches>
+</WwiseDocument>

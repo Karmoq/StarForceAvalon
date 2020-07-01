@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7612386117579235273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2dc8e2867b5ddc46a07e4864ef7a1ae, type: 3}
+  m_Name: Path 1
+  m_EditorClassIdentifier: 
+  pathPositions:
+  - position:
+      x: 262
+      y: 1
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+  endMode: 0
+  rejoinIndex: 0
+  setRotation: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41f3a3edbe1bbe94fab860e1c6ab247a, type: 3}
+  m_Name: Single Hugger
+  m_EditorClassIdentifier: 
+  paths:
+  - {fileID: -7612386117579235273}
+  groups:
+  - {fileID: 3556120557948370064}
+--- !u!114 &3556120557948370064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e7236fc508c0a44c8c5a202edc6ce5a, type: 3}
+  m_Name: Group 1
+  m_EditorClassIdentifier: 
+  encounter: {fileID: 11400000}
+  members:
+  - prefab: {fileID: 11400000, guid: 03cc213867c62b94980d953c9cdfa7b2, type: 2}
+    pause: 1
+    path: {fileID: -7612386117579235273}
+    pullable: 1
+    upgradeType: 1

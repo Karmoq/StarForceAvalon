@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb60b59fb0cf3754cb3939cb32c52132, type: 3}
+  m_Name: Homing Lvl 1
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: -7881090927473132818, guid: 8a7300f99cfb6f14fbf5bd9037b5fd49, type: 3}
+  - {fileID: -5220603423500668723, guid: 8a7300f99cfb6f14fbf5bd9037b5fd49, type: 3}
+  - {fileID: -297013575670556567, guid: 8a7300f99cfb6f14fbf5bd9037b5fd49, type: 3}
+  - {fileID: 673551490950554818, guid: 8a7300f99cfb6f14fbf5bd9037b5fd49, type: 3}
+  frameRate: 10
+  loop: 1

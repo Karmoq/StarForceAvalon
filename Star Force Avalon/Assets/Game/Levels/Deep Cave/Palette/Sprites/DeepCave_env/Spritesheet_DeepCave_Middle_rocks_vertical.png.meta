@@ -1,0 +1,3077 @@
+fileFormatVersion: 2
+guid: d45f3fd970b384c499765b654802a33a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6118059833814886388
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_0
+  - first:
+      213: 8347914108145492208
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_1
+  - first:
+      213: 7884801626428194447
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_2
+  - first:
+      213: 1353494411147876217
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_3
+  - first:
+      213: -7341117476985519901
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_4
+  - first:
+      213: 2811754843377640509
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_5
+  - first:
+      213: 5203266363212713957
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_6
+  - first:
+      213: 7439758509683375454
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_7
+  - first:
+      213: 5380891402416332992
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_8
+  - first:
+      213: -2843363911564815434
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_9
+  - first:
+      213: -5958309993139034580
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_10
+  - first:
+      213: 7265919657457262147
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_11
+  - first:
+      213: -3340558010168007820
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_12
+  - first:
+      213: -5804104088048277001
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_13
+  - first:
+      213: 8354279802666817781
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_14
+  - first:
+      213: 8109366186665291309
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_15
+  - first:
+      213: 289637699771113492
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_16
+  - first:
+      213: -2956792544086665195
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_17
+  - first:
+      213: -1568551866414663357
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_18
+  - first:
+      213: -7105632976369839467
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_19
+  - first:
+      213: 2193604410336635038
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_20
+  - first:
+      213: 6430168774269223323
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_21
+  - first:
+      213: 3891761881682564410
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_22
+  - first:
+      213: 1066008642941281560
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_23
+  - first:
+      213: -1540948271177225473
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_24
+  - first:
+      213: -1461714616380195399
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_25
+  - first:
+      213: 8035370104803696452
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_26
+  - first:
+      213: -6300112078524929236
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_27
+  - first:
+      213: 2172211218342471984
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_28
+  - first:
+      213: 4038633004984846743
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_29
+  - first:
+      213: -4010601944429889081
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_30
+  - first:
+      213: -7638999058891967951
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_31
+  - first:
+      213: -5940997062296987999
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_32
+  - first:
+      213: -828556564013319598
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_33
+  - first:
+      213: -6750048214605371333
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_34
+  - first:
+      213: -4376018898091250248
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_35
+  - first:
+      213: 347927305382296859
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_36
+  - first:
+      213: -759319936567648225
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_37
+  - first:
+      213: 324521961950208002
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_38
+  - first:
+      213: 1929609888944876375
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_39
+  - first:
+      213: -5151744197012156009
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_40
+  - first:
+      213: 9212663860902634998
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_41
+  - first:
+      213: 8818660200077800694
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_42
+  - first:
+      213: 7374793695913902052
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_43
+  - first:
+      213: 4828600673570569639
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_44
+  - first:
+      213: 9039844118712531859
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_45
+  - first:
+      213: -1380585246038811260
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_46
+  - first:
+      213: -5763334913423450498
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_47
+  - first:
+      213: 7787035538438079378
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_48
+  - first:
+      213: 580604347569787845
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_49
+  - first:
+      213: 3148066750639971568
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_50
+  - first:
+      213: 2361679483467214375
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_51
+  - first:
+      213: -7593903830587813124
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_52
+  - first:
+      213: 3993264802181849852
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_53
+  - first:
+      213: -1044582066836388870
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_54
+  - first:
+      213: -7418394092551726429
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_55
+  - first:
+      213: -1207495696817726199
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_56
+  - first:
+      213: 5967204810997206096
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_57
+  - first:
+      213: 7585576837254044004
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_58
+  - first:
+      213: 8910113197856383574
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_59
+  - first:
+      213: 8192678697777805138
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_60
+  - first:
+      213: 4988514143580314711
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_61
+  - first:
+      213: -5893038882419511803
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_62
+  - first:
+      213: 8093636720079145785
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_63
+  - first:
+      213: 2669972517715781507
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_64
+  - first:
+      213: 1547853791110927727
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_65
+  - first:
+      213: -6295727270898443916
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_66
+  - first:
+      213: 3435499883615618273
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_67
+  - first:
+      213: 1687159856939044063
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_68
+  - first:
+      213: -4854617199061395242
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_69
+  - first:
+      213: 1262035392491757754
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_70
+  - first:
+      213: -3023075264909196419
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_71
+  - first:
+      213: 4592354636579092661
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_72
+  - first:
+      213: 1410679043035128436
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_73
+  - first:
+      213: -8041493393552665184
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_74
+  - first:
+      213: -3858433594435630305
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_75
+  - first:
+      213: -3221238575668325620
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_76
+  - first:
+      213: -2249988317198814690
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_77
+  - first:
+      213: 8937945262212053586
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_78
+  - first:
+      213: -8105477634929121586
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_79
+  - first:
+      213: -2204910527979403926
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_80
+  - first:
+      213: -3145946166970297972
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_81
+  - first:
+      213: -5639354249051442041
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_82
+  - first:
+      213: -1935553763156227713
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_83
+  - first:
+      213: -1068492415373324799
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_84
+  - first:
+      213: -2044883205285206842
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_85
+  - first:
+      213: 7445031228728829097
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_86
+  - first:
+      213: 8014093028174103730
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_87
+  - first:
+      213: -2901728591424728904
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_88
+  - first:
+      213: 1648227470322906511
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_89
+  - first:
+      213: -2726714458175865830
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_90
+  - first:
+      213: -5481263187833239406
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_91
+  - first:
+      213: 3144743054446086354
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_92
+  - first:
+      213: 278153526755044208
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_93
+  - first:
+      213: 1497986030264399214
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_94
+  - first:
+      213: 5190524375762779209
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_95
+  - first:
+      213: 5198712582178022046
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_96
+  - first:
+      213: 7888219542426373265
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_97
+  - first:
+      213: 3398511011215434582
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_98
+  - first:
+      213: -8017212703492341271
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_99
+  - first:
+      213: -7600730724830851073
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_100
+  - first:
+      213: 3213084991093015712
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_101
+  - first:
+      213: -3225095353117428690
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_102
+  - first:
+      213: 7748699420665084457
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_103
+  - first:
+      213: 838641896447090151
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_104
+  - first:
+      213: 7543907176233388408
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_105
+  - first:
+      213: 7177496675695508141
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_106
+  - first:
+      213: -5282303714517429975
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_107
+  - first:
+      213: 7875045830584741487
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_108
+  - first:
+      213: 5863343827944151589
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_109
+  - first:
+      213: -1202392841098573314
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_110
+  - first:
+      213: -1803884905722998145
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_111
+  - first:
+      213: -7592568872363315275
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_112
+  - first:
+      213: 6628027150845866924
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_113
+  - first:
+      213: 1241462150109419809
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_114
+  - first:
+      213: -7516999436433971033
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_115
+  - first:
+      213: -7677786142717615834
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_116
+  - first:
+      213: -7676688462441328422
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_117
+  - first:
+      213: 6771649407221099624
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_118
+  - first:
+      213: 396440942821387292
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_119
+  - first:
+      213: -4739550305324444074
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_120
+  - first:
+      213: -6524850896033707462
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_121
+  - first:
+      213: 1086836800278633920
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_122
+  - first:
+      213: -843796766193309298
+    second: Spritesheet_DeepCave_Middle_rocks_vertical_123
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_0
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c7cd8395ee78b742982d7122af777d6
+      internalID: 6118059833814886388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1517b5fc0be153545b12b5270551192b
+      internalID: 8347914108145492208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_2
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f26a9b691ffdc42b2ecadbbe2d3d03
+      internalID: 7884801626428194447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31ad2bedd4e48f248a0a87cc09b26264
+      internalID: 1353494411147876217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_4
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a06740e497d6db44a44c198e8c2c7ff
+      internalID: -7341117476985519901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c1b8126238a6a4781ced26a82fe0f7
+      internalID: 2811754843377640509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_6
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86568f32f234ea849b2205b840197fba
+      internalID: 5203266363212713957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_7
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4f6df91cf22d2478a67c18e99d33a5
+      internalID: 7439758509683375454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_8
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a639f6bdf57122488c24fe7ec12ae12
+      internalID: 5380891402416332992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_9
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553d2d45e5455704d9f7b4f809d2318c
+      internalID: -2843363911564815434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_10
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6c4c19b44c773c46bf3ad3bd2fd2591
+      internalID: -5958309993139034580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_11
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 288
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13be855090fb0f34aa12866cf9f40f4c
+      internalID: 7265919657457262147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6aefce6d2344404c93ed380d3e3ada5
+      internalID: -3340558010168007820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_13
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5faada9df3de4d4497f7580b43b7b83
+      internalID: -5804104088048277001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_14
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f16d937c1ac3a4b9f14418f879aee5
+      internalID: 8354279802666817781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_15
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1675228627a744a4e80278cb3a792a48
+      internalID: 8109366186665291309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_16
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c42d4ecf817c394a946b23195b3f468
+      internalID: 289637699771113492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e1cee6074bf0245ae979d227466028
+      internalID: -2956792544086665195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_18
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb2123ebb338b1942bc44a8ce1c4b87c
+      internalID: -1568551866414663357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_19
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40f2d28c281dbe74294eff848597c28e
+      internalID: -7105632976369839467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_20
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa3c57bacaf1c68469bf083458ae21d7
+      internalID: 2193604410336635038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf3d5425c263e74da0b8f0f414d382a
+      internalID: 6430168774269223323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_22
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc4ba3caf70ea14b956d50b0d488a29
+      internalID: 3891761881682564410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_23
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9beef7970f5c16e44855d8ed30d98325
+      internalID: 1066008642941281560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_24
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b3e338eaf349a448ba53a011479c341
+      internalID: -1540948271177225473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_25
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5f9cf2ab95cfd241a1e8baf0311dd0c
+      internalID: -1461714616380195399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_26
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4ed0382f978bd48a71479de6e5bcec
+      internalID: 8035370104803696452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_27
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e5b54e28f182a04aa8fabd957e25c2b
+      internalID: -6300112078524929236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_28
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 082e8ebfe5e7ec248968e40aaaebdcfd
+      internalID: 2172211218342471984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_29
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 549ee2d5fe1b1a341b228a7346927046
+      internalID: 4038633004984846743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_30
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c49b6127206b04d970774f0818a65e
+      internalID: -4010601944429889081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_31
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c6df1401c7a2f540a059d701fbcbc7b
+      internalID: -7638999058891967951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50b06fff132cedd4fb21b6dd97400cf8
+      internalID: -5940997062296987999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_33
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e099d93808e90bf458e770a5de49eaa8
+      internalID: -828556564013319598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_34
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 224
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcec641bd4a8dc645bb94153ea3e5300
+      internalID: -6750048214605371333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04ee7fce839d6b441ac0f4f8802f92e2
+      internalID: -4376018898091250248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_36
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 187f51cb81b5f574da6fb1cada0a3587
+      internalID: 347927305382296859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_37
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dcead7f3d7a6b34c98cb2c4b9b5d3fc
+      internalID: -759319936567648225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e466badb6c976446838b75b2caa92e2
+      internalID: 324521961950208002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_39
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 658b80e33c568dc419dfe67cc9417f4b
+      internalID: 1929609888944876375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_40
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 454ccb1e94cfabf4b8109a1aeef07771
+      internalID: -5151744197012156009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_41
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a7407e9ea08184a8ce7560f445d79d
+      internalID: 9212663860902634998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_42
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f84671b12eb37124ab29ca13a9bc055a
+      internalID: 8818660200077800694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_43
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 192
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390cb5f021755c04da110e36353c3dda
+      internalID: 7374793695913902052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3435b43f24511ba45bde5a70c95fae2e
+      internalID: 4828600673570569639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_45
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b94f11ef010a844b7c59bbf544aaed
+      internalID: 9039844118712531859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_46
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba8ee80557d378a4eba6cb6df01c6f85
+      internalID: -1380585246038811260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_47
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c8112c36916cbb4aaa5149b7ae5c1c8
+      internalID: -5763334913423450498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_48
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f485352b18c0f448cc5e38c618c3ca
+      internalID: 7787035538438079378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_49
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb2e3130ea8085649920eea67d44019b
+      internalID: 580604347569787845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_50
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e9e79753afc95b4c81ba72b2a6e09fd
+      internalID: 3148066750639971568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_51
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b62ffd045def3041a56a75f7b4df1de
+      internalID: 2361679483467214375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_52
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 160
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bee8317797809244b28dba6724aa090
+      internalID: -7593903830587813124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5fcac83e30bf1a4f99c52eb4d2c8c41
+      internalID: 3993264802181849852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_54
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479ad0f61eaa6e74c97004bf013f6701
+      internalID: -1044582066836388870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_55
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8965bc8ab058f4c9dd8475fd994180
+      internalID: -7418394092551726429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_56
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b6387c7c7cd6f143a07e4ff009d263a
+      internalID: -1207495696817726199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_57
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83916f27f5a5166498a1e0949e3eea5f
+      internalID: 5967204810997206096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_58
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbcfb651fa0e6ad41a4bfaaaa6f262b4
+      internalID: 7585576837254044004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_59
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 312ac3a14b378cf488c3d390bb373006
+      internalID: 8910113197856383574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_60
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 942912f5afc2a544f92e87df41122a71
+      internalID: 8192678697777805138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_61
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b047d3ce48448d498720e248421ecfa
+      internalID: 4988514143580314711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_62
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4d3068aeff933b4887a28edbba435ec
+      internalID: -5893038882419511803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_63
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c61c3591cb1ba499109da925923f5c
+      internalID: 8093636720079145785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_64
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c05ea2855d9e6449a50d4e8cd706dbb
+      internalID: 2669972517715781507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_65
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3a022a9d1abc0a40b05fb9e596089f5
+      internalID: 1547853791110927727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_66
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ba9e2c474af3d4ba4cebd067ec35ed
+      internalID: -6295727270898443916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_67
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd19caa89e7c8c94aa31bdace1d7f3fd
+      internalID: 3435499883615618273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f952eab429726240b34a4d1d71ca294
+      internalID: 1687159856939044063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_69
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5304a4f416a22a419c7db6568fefb48
+      internalID: -4854617199061395242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_70
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df200e65e5b80e5409cf0963bb9887d5
+      internalID: 1262035392491757754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_71
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e20bec068b3e0254daab40b109c713c4
+      internalID: -3023075264909196419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_72
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc2aece31193b94bbaedfc2863bd563
+      internalID: 4592354636579092661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_73
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7dcd08a122e6ae45a80a202753054d5
+      internalID: 1410679043035128436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_74
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 361a4fef7957a5748aec3a903720a458
+      internalID: -8041493393552665184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_75
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1b632fa7a6b30439b6e0c874215942
+      internalID: -3858433594435630305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_76
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc8a16258e40f4647b5710bba3e4d690
+      internalID: -3221238575668325620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_77
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f635325a3a7de594f83f4998b88552a2
+      internalID: -2249988317198814690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_78
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39b68acc0f19bf64eaeaf3cf6da26f25
+      internalID: 8937945262212053586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_79
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b0cacf162e05c4c8c056ad9facee12
+      internalID: -8105477634929121586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_80
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8cd732404f23c48a6d3709fcef6474
+      internalID: -2204910527979403926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_81
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 96
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61e5705d4f0897946b50c458497adc30
+      internalID: -3145946166970297972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6efa974f4b400144859afda4cf44479
+      internalID: -5639354249051442041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_83
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98d77eb1ac48e845bb0feb9020d7ef1
+      internalID: -1935553763156227713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_84
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae56e3e665ee0794d8543baf76dfcfec
+      internalID: -1068492415373324799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_85
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795a0bed4e7cff5418677cdac984bec6
+      internalID: -2044883205285206842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_86
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79b30d4c0f6d2043a458c41c3387ca4
+      internalID: 7445031228728829097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_87
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 886f230ad3591fe47a109ec220b4b255
+      internalID: 8014093028174103730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_88
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81ae91e158602fd469e57816beabbdfb
+      internalID: -2901728591424728904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_89
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c72e29e894f406e4dbb4b83105b31b72
+      internalID: 1648227470322906511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_90
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d2ea463f04fed842be1c11c4c6baf4c
+      internalID: -2726714458175865830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_91
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0b549c1846664d449540b3cc12f1264
+      internalID: -5481263187833239406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_92
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea82964988c2ee5448ab67c45c2f276f
+      internalID: 3144743054446086354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_93
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d9e6e7b58a96a4f8e01ae730b5dde6
+      internalID: 278153526755044208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_94
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346a8cde2616eaa4fb3a8c2176066e10
+      internalID: 1497986030264399214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_95
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12efb85cc60a381449d3cda6ed8270bc
+      internalID: 5190524375762779209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e8d25646987c384ebde6a9e97558257
+      internalID: 5198712582178022046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_97
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4f564be638e0234688e466d5c2b7ab7
+      internalID: 7888219542426373265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_98
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f154d7f1c91aff048bc889a724e379ba
+      internalID: 3398511011215434582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_99
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db2c619e626df342abf8e34dda2205a
+      internalID: -8017212703492341271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_100
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1197d3460bc59874599f215ec391f999
+      internalID: -7600730724830851073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_101
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9300bccd7e2154192389fb5afaf94c
+      internalID: 3213084991093015712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_102
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e30b7ffb0b68e43b734e9d585ce2e2
+      internalID: -3225095353117428690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_103
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350b765e30e6b6b478e60e80e587998a
+      internalID: 7748699420665084457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_104
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a794e07ad7462f34db289e5371c10b02
+      internalID: 838641896447090151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_105
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9fcfafdbd0685843a3cf54d21cf9769
+      internalID: 7543907176233388408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_106
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383069702e118a94b9271359db94007b
+      internalID: 7177496675695508141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_107
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 364d7311954b10d41a5391c5b588a061
+      internalID: -5282303714517429975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_108
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9be7d3b7fea29846bfc3e6219403aa2
+      internalID: 7875045830584741487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_109
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8740a39c54a0ac8419b4ffcc05cac88f
+      internalID: 5863343827944151589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caccc1d708cf2d247afbef62f115d660
+      internalID: -1202392841098573314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_111
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e2459f6c0ddb644b6777e4b99e5cd9
+      internalID: -1803884905722998145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_112
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c71f643b93aa624eb7f1a85bdccdac1
+      internalID: -7592568872363315275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_113
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02681c469190d6d408f42fdc0a086210
+      internalID: 6628027150845866924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_114
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71d78d2567877514588d1453256703c0
+      internalID: 1241462150109419809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_115
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95a7dde528e4aea4ca91106950bf346f
+      internalID: -7516999436433971033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_116
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5733efe429166bd4e80634294e200533
+      internalID: -7677786142717615834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_117
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af1b1bd7db609154a97c84c9607240d6
+      internalID: -7676688462441328422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_118
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c98507d9aa7ac4439b3a4d402d66625
+      internalID: 6771649407221099624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_119
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6a8fe8bc66aefa4cb22f2c87b15b3c4
+      internalID: 396440942821387292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_120
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4bb8a4176252bc47bc88f82d6dd4440
+      internalID: -4739550305324444074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_121
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87d4d761f4f3a73409134d2d81da5c22
+      internalID: -6524850896033707462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_122
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b60d3539cc748d3449c4a22c12b2acea
+      internalID: 1086836800278633920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spritesheet_DeepCave_Middle_rocks_vertical_123
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c349879ae3f558a4287b74db61da2c64
+      internalID: -843796766193309298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: de717498bc616f04aa9d5efc889b3f90
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

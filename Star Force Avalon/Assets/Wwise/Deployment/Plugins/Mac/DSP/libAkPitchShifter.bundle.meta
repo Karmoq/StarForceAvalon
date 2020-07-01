@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 21883512cb64eff4f886eedbf0198663
+guid: b9ae55888d484834e9440468e1f430fb
 PluginImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -21,7 +21,9 @@ PluginImporter:
     second:
       enabled: 1
       settings:
+        CPU: AnyCPU
         DefaultValueInitialized: true
+        OS: OSX
   - first:
       Standalone: OSXUniversal
     second:

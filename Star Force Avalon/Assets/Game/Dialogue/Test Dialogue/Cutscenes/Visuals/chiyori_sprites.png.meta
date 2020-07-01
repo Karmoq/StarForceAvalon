@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 9d8506fab2b6ea649b95f7f9ad0a539c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8921087012496048219
+    second: chiyori_sprites_0
+  - first:
+      213: -3988066554025046691
+    second: chiyori_sprites_1
+  - first:
+      213: 7343177496979493928
+    second: chiyori_sprites_2
+  - first:
+      213: 2606858047102500510
+    second: chiyori_sprites_3
+  - first:
+      213: -1361293176669547560
+    second: chiyori_sprites_4
+  - first:
+      213: 3921303351889130482
+    second: chiyori_sprites_5
+  - first:
+      213: 188673493762044030
+    second: chiyori_sprites_6
+  - first:
+      213: 5285427941983949888
+    second: chiyori_sprites_7
+  - first:
+      213: -5198007703567199450
+    second: chiyori_sprites_8
+  - first:
+      213: 1604988635869869988
+    second: chiyori_sprites_9
+  - first:
+      213: 6480476095413476138
+    second: chiyori_sprites_10
+  - first:
+      213: -6702532926619527106
+    second: chiyori_sprites_11
+  - first:
+      213: -8808135605810876603
+    second: chiyori_sprites_12
+  - first:
+      213: -5834406843888871171
+    second: chiyori_sprites_13
+  - first:
+      213: -6071107147192576571
+    second: chiyori_sprites_14
+  - first:
+      213: 8025477800312096427
+    second: chiyori_sprites_15
+  - first:
+      213: -2239429301617052905
+    second: chiyori_sprites_16
+  - first:
+      213: -6146413207016378100
+    second: chiyori_sprites_17
+  - first:
+      213: 1914849080973464307
+    second: chiyori_sprites_18
+  - first:
+      213: -438034612486879187
+    second: chiyori_sprites_19
+  - first:
+      213: 7208294125644214987
+    second: chiyori_sprites_20
+  - first:
+      213: 7386915971227389249
+    second: chiyori_sprites_21
+  - first:
+      213: 2345653301491818753
+    second: chiyori_sprites_22
+  - first:
+      213: 191559689015407705
+    second: chiyori_sprites_23
+  - first:
+      213: -5857843396506764016
+    second: chiyori_sprites_24
+  - first:
+      213: 4752544685610293785
+    second: chiyori_sprites_25
+  - first:
+      213: -4381176637057078477
+    second: chiyori_sprites_26
+  - first:
+      213: -2784008878487838332
+    second: chiyori_sprites_27
+  - first:
+      213: -9020104863289388836
+    second: chiyori_sprites_28
+  - first:
+      213: 8607352022052648210
+    second: chiyori_sprites_29
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chiyori_sprites_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1348
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fc1580686955524ebcd7fa3736ba22f
+      internalID: 8921087012496048219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_1
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1348
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a44eeb687830c4448114cfe53c5e52d
+      internalID: -3988066554025046691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_2
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1348
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324d3e169633f8f46af0617029520717
+      internalID: 7343177496979493928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_3
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1348
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c261b4a350eed499769d465d8e1184
+      internalID: 2606858047102500510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_4
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1156
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff02c5d096bdce4c83fb7cc74f1817b
+      internalID: -1361293176669547560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1156
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6878c8c34892c844a043373853bf189
+      internalID: 3921303351889130482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_6
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1156
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af45e008287f54644912461db8f81753
+      internalID: 188673493762044030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_7
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 1156
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 762b3b54620355742993877d7a569eea
+      internalID: 5285427941983949888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 964
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201688887bf5d8b41a5b85dd2d333469
+      internalID: -5198007703567199450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_9
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 964
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f2f41e51042b4149842e1ade18da8b5
+      internalID: 1604988635869869988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_10
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 964
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eee7edee77efaa4ea42262d4004fcc4
+      internalID: 6480476095413476138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_11
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 964
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9986952b56b840742adbb66503f5411e
+      internalID: -6702532926619527106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 772
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04df020be36e0484fa4fa10b3e39c73c
+      internalID: -8808135605810876603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_13
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 772
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64269c863fb96ff46b51ede34f165c1b
+      internalID: -5834406843888871171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_14
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 772
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 308fbe5590bbd5d4188f45ec664bb4a4
+      internalID: -6071107147192576571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_15
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 772
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e57bc8a20e5b04944bea5168dac8840f
+      internalID: 8025477800312096427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 580
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c4223bc2f4991743b75febb179e948a
+      internalID: -2239429301617052905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_17
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 580
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05aa258401754ee47b185c7a21f36fe0
+      internalID: -6146413207016378100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_18
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 580
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012efd6c7ddf94c4eafebc4427875003
+      internalID: 1914849080973464307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_19
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 580
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c779afa748872b41b5e5c41c09fb113
+      internalID: -438034612486879187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 388
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8a4e69fc6fb86b45b79e5e94680129b
+      internalID: 7208294125644214987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_21
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 388
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4def23d21a7e204f920c5f46c8a4ae8
+      internalID: 7386915971227389249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_22
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 388
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c942fa77dd903ec40b84cd6cc1210287
+      internalID: 2345653301491818753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_23
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 388
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035f5b85340982a44a98161812b7658b
+      internalID: 191559689015407705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 196
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d56a581c3fdd5544806bcf7235f597e
+      internalID: -5857843396506764016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_25
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 196
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2b1a68798934e4d85d3d1300f2524f
+      internalID: 4752544685610293785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_26
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 196
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f301bc8650edfa4a83d29bf050fba64
+      internalID: -4381176637057078477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_27
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 196
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab0d3f170b6218449ea69b44a9d74b2
+      internalID: -2784008878487838332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_28
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b25021c7d3a3fc44ad4931587c2786c
+      internalID: -9020104863289388836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_sprites_29
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 4
+        width: 230
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d214ec4d9e08c4b8f78538319d6496
+      internalID: 8607352022052648210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5dfa3a43de8bab1458ddb525f75d044c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

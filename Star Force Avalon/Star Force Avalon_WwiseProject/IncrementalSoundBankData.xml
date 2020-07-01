@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<IncrementalBankBuild Version="6" Flags="861300542">
+	<Platform GUID="{ABF31A71-B6E2-4DF6-BCAF-868684087384}">
+		<Banks>
+			<Language ID="393239870">
+				<File Name="Init" Hash="1299552841" Timestamp="1568686248"/>
+				<File Name="Main_Soundbank" Hash="2571780886" Timestamp="1569357924"/>
+			</Language>
+		</Banks>
+		<XMLInfo>
+			<Language ID="-1">
+				<File Name="" Hash="1936853334" Timestamp="1569357924"/>
+			</Language>
+		</XMLInfo>
+	</Platform>
+	<Platform GUID="{B458E956-1759-4FC7-842F-4D5DD08F30C6}">
+		<Banks>
+			<Language ID="393239870">
+				<File Name="Init" Hash="3953480231" Timestamp="1568686097"/>
+				<File Name="Main_Soundbank" Hash="567933068" Timestamp="1569357932"/>
+			</Language>
+		</Banks>
+		<XMLInfo>
+			<Language ID="-1">
+				<File Name="" Hash="1858251849" Timestamp="1569357932"/>
+			</Language>
+		</XMLInfo>
+	</Platform>
+	<Platform GUID="{E38C702D-199A-4FD8-8439-4A2329A9E52B}">
+		<Banks>
+			<Language ID="393239870">
+				<File Name="Init" Hash="3422722401" Timestamp="1568686098"/>
+				<File Name="Main_Soundbank" Hash="567933068" Timestamp="1569357940"/>
+			</Language>
+		</Banks>
+		<XMLInfo>
+			<Language ID="-1">
+				<File Name="" Hash="316430375" Timestamp="1569357940"/>
+			</Language>
+		</XMLInfo>
+	</Platform>
+</IncrementalBankBuild>

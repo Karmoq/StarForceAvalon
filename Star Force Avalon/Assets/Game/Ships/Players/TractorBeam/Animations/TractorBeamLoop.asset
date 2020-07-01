@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb60b59fb0cf3754cb3939cb32c52132, type: 3}
+  m_Name: TractorBeamLoop
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: -8549204136162609516, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -2922004425449433286, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: 3784948798759624378, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: 185537092908771563, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -1575223244683140135, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: 5734150558033118383, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  frameRate: 20
+  loop: 1

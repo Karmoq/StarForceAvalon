@@ -9,18 +9,18 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7790b65e3a920454693ef9234389145c, type: 3}
+  m_Script: {fileID: 11500000, guid: 2e20fb0b05e7abb49825affe8b3918b5, type: 3}
   m_Name: AkWwiseInitializationSettings
   m_EditorClassIdentifier: 
   PlatformSettingsNameList:
+  - Android
   - Mac
   - Windows
   PlatformSettingsList:
-  - {fileID: 11400000, guid: 6bfcfde84e8ff6d4c94ca1e5a885ed18, type: 2}
-  - {fileID: 11400000, guid: 087e17ff2e59fcf4ba0705d568e41f07, type: 2}
-  InvalidReferencePlatforms:
-  - Android
-  - iOS
+  - {fileID: 11400000, guid: ed1ec7cbb3e70f2488d4502e91c8691a, type: 2}
+  - {fileID: 11400000, guid: 52e3d48968b91f548ada2a9a27a40ded, type: 2}
+  - {fileID: 11400000, guid: 7f261a73d7812fd4ebb85952175264a5, type: 2}
+  InvalidReferencePlatforms: []
   UserSettings:
     m_BasePath: Audio\GeneratedSoundBanks
     m_StartupLanguage: English(US)

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{F600A322-FCDD-4142-8A50-83BA3EC3DF3F}" SchemaVersion="94">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{F600A322-FCDD-4142-8A50-83BA3EC3DF3F}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<PropertyList>
+						<Property Name="BypassEffect1" Type="bool">
+							<ValueList>
+								<Value>True</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="AudioDevice">
+							<ObjectRef Name="System" ID="{593EC232-9624-4CF3-AADC-8EF75A14DDEA}" WorkUnitID="{601F85B9-F9FF-46ED-A157-A03AED9E5721}"/>
+						</Reference>
+						<Reference Name="Effect0" PluginName="Wwise Gain" CompanyID="0" PluginID="139" PluginType="3">
+							<ObjectRef Name="New_Wwise_Gain" ID="{A65A8E5C-81A2-4B56-AFE1-99A31105956E}" WorkUnitID="{62D7879B-278F-495F-B1B1-3CCFAD2A8192}"/>
+						</Reference>
+						<Reference Name="Effect1" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+							<ObjectRef Name="New_Wwise_Guitar_Distortion_01" ID="{4FDBBFE8-C917-43AD-AC3D-9A73563F2FB2}" WorkUnitID="{62D7879B-278F-495F-B1B1-3CCFAD2A8192}"/>
+						</Reference>
+						<Reference Name="Effect2" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+							<ObjectRef Name="Brick_Wall_Minus_1dB_Peak_Fast_Release" ID="{2144284E-7ADD-4341-86A4-4E468BEC9A2D}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="Chiyori_Weapon_Bus" ID="{8E9E9A77-FC3F-44D0-972C-9C10BA3A759A}">
+							<PropertyList>
+								<Property Name="BusVolume" Type="Real64">
+									<ValueList>
+										<Value>7</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Effect0">
+									<Custom CreatedFrom="{43D99E25-BBCF-4CF2-B494-95EA0D49EE4A}">
+										<Effect Name="New_Wwise_Compressor_03_(Custom)" ID="{41EC864C-4358-492C-83F2-F4425801A4CF}" ShortID="493526992" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+											<PropertyList>
+												<Property Name="OutputGain" Type="Real32" Value="1.5"/>
+												<Property Name="Ratio" Type="Real32" Value="3"/>
+												<Property Name="Threshold" Type="Real32" Value="-36"/>
+											</PropertyList>
+										</Effect>
+									</Custom>
+								</Reference>
+								<Reference Name="Effect1">
+									<Custom CreatedFrom="{EF50EC10-0265-49AD-81AD-8FB6A425F826}">
+										<Effect Name="New_Wwise_Guitar_Distortion_02_(Custom)" ID="{76CC2196-C2A5-453A-A4E4-26CB76476670}" ShortID="208111057" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+											<PropertyList>
+												<Property Name="DistortionDrive" Type="Real32" Value="100"/>
+												<Property Name="DistortionTone" Type="Real32" Value="100"/>
+												<Property Name="DistortionType" Type="int32" Value="3"/>
+												<Property Name="OutputLevel" Type="Real32" Value="-3"/>
+												<Property Name="PreEQBand1Enable" Type="bool" Value="True"/>
+												<Property Name="PreEQBand1Frequency" Type="Real32" Value="315"/>
+												<Property Name="PreEQBand1Gain" Type="Real32" Value="3"/>
+												<Property Name="WetDryMix" Type="Real32" Value="10"/>
+											</PropertyList>
+										</Effect>
+									</Custom>
+								</Reference>
+								<Reference Name="Effect2">
+									<Custom CreatedFrom="{E1D487FA-4F45-4487-BC1A-DA54EA2296E5}">
+										<Effect Name="New_Wwise_Parametric_EQ_03_(Custom)" ID="{47E3BA6B-A446-4C1A-8A57-949D489F8149}" ShortID="638202980" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+											<PropertyList>
+												<Property Name="FrequencyBand1" Type="Real32" Value="250"/>
+												<Property Name="GainBand1" Type="Real32" Value="6"/>
+												<Property Name="GainBand3" Type="Real32" Value="-1.5"/>
+												<Property Name="OutputLevel" Type="Real32" Value="-1"/>
+											</PropertyList>
+										</Effect>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+						</Bus>
+						<Bus Name="Creep_Weapon_Bus" ID="{D5C31805-9A2C-4A0E-91E4-23FB852458AA}"/>
+						<Bus Name="Creep_Explosion_Bus" ID="{63F5DD5D-1EAA-4900-BCF8-92E7082B6496}"/>
+						<Bus Name="Chiyori_Misc_Bus" ID="{CC0DBCB8-73FC-4C29-B5F6-210F9FCC311E}"/>
+						<Bus Name="Boss_Bus" ID="{B8C68A15-259E-4054-8802-153CB9F920EF}"/>
+					</ChildrenList>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{639D9C82-7554-4E47-AD51-7D256080DC25}" SchemaVersion="94">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{639D9C82-7554-4E47-AD51-7D256080DC25}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="Player_Health" ID="{3403CFE2-FFBB-4336-9762-CB2059A4F921}">
+					<ChildrenList>
+						<State Name="None" ID="{815345F5-8665-4C66-AB80-DB1277E31D1F}"/>
+						<State Name="Normal" ID="{03B7ED13-F570-44CD-B5CF-9B13853A6F12}"/>
+						<State Name="Low" ID="{0FEF69E5-1CA1-4613-B6CB-E7DB9F61B514}"/>
+						<State Name="Dead" ID="{8F2095CB-4C7E-434C-BC93-4E58D747FC1F}"/>
+					</ChildrenList>
+					<TransitionList>
+						<Transition>
+							<StartState Name="Normal" ID="{03B7ED13-F570-44CD-B5CF-9B13853A6F12}"/>
+							<EndState Name="Low" ID="{0FEF69E5-1CA1-4613-B6CB-E7DB9F61B514}"/>
+							<Time>1</Time>
+							<IsShared>true</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Low" ID="{0FEF69E5-1CA1-4613-B6CB-E7DB9F61B514}"/>
+							<EndState Name="Dead" ID="{8F2095CB-4C7E-434C-BC93-4E58D747FC1F}"/>
+							<Time>1</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Dead" ID="{8F2095CB-4C7E-434C-BC93-4E58D747FC1F}"/>
+							<EndState Name="Normal" ID="{03B7ED13-F570-44CD-B5CF-9B13853A6F12}"/>
+							<Time>1</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+					</TransitionList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

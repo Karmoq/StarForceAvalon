@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41f3a3edbe1bbe94fab860e1c6ab247a, type: 3}
+  m_Name: Single Fighter
+  m_EditorClassIdentifier: 
+  paths:
+  - {fileID: 3613507760772475675}
+  groups:
+  - {fileID: 5804600779728459971}
+--- !u!114 &3613507760772475675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2dc8e2867b5ddc46a07e4864ef7a1ae, type: 3}
+  m_Name: Path 1
+  m_EditorClassIdentifier: 
+  pathPositions:
+  - position:
+      x: -208
+      y: 147
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: -720
+    speed: 100
+  - position:
+      x: -99
+      y: 123
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: -540
+    speed: 100
+  - position:
+      x: -3
+      y: 91
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: -360
+    speed: 100
+  - position:
+      x: 54
+      y: 58
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: -180
+    speed: 100
+  - position:
+      x: 89
+      y: 21
+      z: 0
+    waitTime: 2
+    shoot: 0
+    rotationAngle: 0
+    speed: 100
+  - position:
+      x: 103
+      y: 21
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 200
+  - position:
+      x: 144
+      y: 70
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 187
+      y: 20
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 146
+      y: -30
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  endMode: 1
+  rejoinIndex: 5
+  setRotation: 1
+  setSpeed: 0
+--- !u!114 &5804600779728459971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e7236fc508c0a44c8c5a202edc6ce5a, type: 3}
+  m_Name: Group 1
+  m_EditorClassIdentifier: 
+  encounter: {fileID: 11400000}
+  members:
+  - prefab: {fileID: 11400000, guid: 8a85a9f1b986ad148a764d21a4f24f65, type: 2}
+    pause: 1
+    path: {fileID: 3613507760772475675}
+    pullable: 1
+    upgradeType: 1

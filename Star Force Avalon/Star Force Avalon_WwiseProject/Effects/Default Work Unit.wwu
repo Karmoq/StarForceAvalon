@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{62D7879B-278F-495F-B1B1-3CCFAD2A8192}" SchemaVersion="94">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{62D7879B-278F-495F-B1B1-3CCFAD2A8192}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="New_Wwise_Pitch_Shifter" ID="{573E99D1-269E-4F2B-90CB-3F898127F78E}" PluginName="Wwise Pitch Shifter" CompanyID="0" PluginID="136" PluginType="3">
+					<PropertyList>
+						<Property Name="DelayTime" Type="Real32" Value="10"/>
+						<Property Name="Pitch" Type="Real32" Value="400"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Wwise_Time_Stretch" ID="{3267C314-B5AC-4247-8BE1-79AC851FAC9A}" PluginName="Wwise Time Stretch" CompanyID="0" PluginID="130" PluginType="3">
+					<PropertyList>
+						<Property Name="TimeStretch" Type="Real32" Value="200"/>
+						<Property Name="WindowSize" Type="int32" Value="512"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Wwise_Pitch_Shifter_01" ID="{9B0720B1-C767-4DB4-99A5-8120A879FFF3}" PluginName="Wwise Pitch Shifter" CompanyID="0" PluginID="136" PluginType="3">
+					<PropertyList>
+						<Property Name="DelayTime" Type="Real32" Value="10"/>
+						<Property Name="Pitch" Type="Real32" Value="-1200"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Wwise_Gain" ID="{A65A8E5C-81A2-4B56-AFE1-99A31105956E}" PluginName="Wwise Gain" CompanyID="0" PluginID="139" PluginType="3"/>
+				<Effect Name="New_Wwise_Guitar_Distortion" ID="{D5BCF0C2-D8BD-45A3-AA36-88B7BA8D800F}" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+					<PropertyList>
+						<Property Name="DistortionDrive" Type="Real32" Value="55"/>
+						<Property Name="DistortionTone" Type="Real32" Value="63"/>
+						<Property Name="DistortionType" Type="int32" Value="1"/>
+						<Property Name="OutputLevel" Type="Real32" Value="-8"/>
+						<Property Name="PreEQBand3Enable" Type="bool" Value="True"/>
+						<Property Name="PreEQBand3FilterType" Type="int32" Value="2"/>
+						<Property Name="PreEQBand3Frequency" Type="Real32" Value="3000"/>
+						<Property Name="PreEQBand3Gain" Type="Real32" Value="3"/>
+						<Property Name="Rectification" Type="Real32" Value="50"/>
+						<Property Name="WetDryMix" Type="Real32" Value="20"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Wwise_Guitar_Distortion_01" ID="{4FDBBFE8-C917-43AD-AC3D-9A73563F2FB2}" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+					<PropertyList>
+						<Property Name="DistortionDrive" Type="Real32" Value="100"/>
+						<Property Name="DistortionType" Type="int32" Value="1"/>
+						<Property Name="OutputLevel" Type="Real32" Value="12"/>
+						<Property Name="PostEQBand1Enable" Type="bool" Value="True"/>
+						<Property Name="PostEQBand1Gain" Type="Real32" Value="6"/>
+						<Property Name="PostEQBand3Enable" Type="bool" Value="True"/>
+						<Property Name="PostEQBand3FilterType" Type="int32" Value="3"/>
+						<Property Name="PostEQBand3Frequency" Type="Real32" Value="6300"/>
+						<Property Name="WetDryMix" Type="Real32">
+							<RTPCList>
+								<RTPC Name="" ID="{AB67EF09-A8A7-49A1-A59E-CD358408B308}" ShortID="163714211">
+									<ReferenceList>
+										<Reference Name="ControlInput">
+											<ObjectRef Name="Cancer" ID="{1DA3F2DA-6D55-469E-9A68-7D1944A47F28}" WorkUnitID="{FD643D56-DFB5-476C-A874-B8B0871C3D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<Curve Name="" ID="{8D600C76-E48F-4F3F-934B-A7DDC237A154}">
+										<PropertyList>
+											<Property Name="Flags" Type="int32" Value="1"/>
+										</PropertyList>
+										<PointList>
+											<Point>
+												<XPos>0</XPos>
+												<YPos>-100</YPos>
+												<Flags>5</Flags>
+											</Point>
+											<Point>
+												<XPos>99.999</XPos>
+												<YPos>-100</YPos>
+												<Flags>0</Flags>
+											</Point>
+											<Point>
+												<XPos>100</XPos>
+												<YPos>0</YPos>
+												<Flags>37</Flags>
+											</Point>
+										</PointList>
+									</Curve>
+								</RTPC>
+							</RTPCList>
+						</Property>
+					</PropertyList>
+				</Effect>
+				<Effect Name="New_Wwise_Delay" ID="{5E1FE49D-ABD2-4919-B9EA-BE551BF2C371}" PluginName="Wwise Delay" CompanyID="0" PluginID="106" PluginType="3"/>
+				<Effect Name="New_Wwise_Parametric_EQ" ID="{3028E236-C89E-4967-A790-75E4CDAF2F57}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3"/>
+				<Effect Name="New_Wwise_Parametric_EQ_01" ID="{9C93E829-E4A6-4E85-A15E-E393D9BA3E7B}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3"/>
+				<Effect Name="New_Wwise_Pitch_Shifter_02" ID="{90753768-613A-4DC7-8B52-EE532A60584E}" PluginName="Wwise Pitch Shifter" CompanyID="0" PluginID="136" PluginType="3"/>
+				<Effect Name="New_Wwise_Pitch_Shifter_03" ID="{0B9CEBAD-81E6-4510-9BFD-DF221D9FA607}" PluginName="Wwise Pitch Shifter" CompanyID="0" PluginID="136" PluginType="3"/>
+				<Effect Name="New_Wwise_Harmonizer" ID="{F4CA02FA-0D01-47B0-9530-A92B965D917E}" PluginName="Wwise Harmonizer" CompanyID="0" PluginID="138" PluginType="3"/>
+				<Effect Name="New_Wwise_Pitch_Shifter_04" ID="{6759B675-7EAA-42B4-801C-DF22A66B116C}" PluginName="Wwise Pitch Shifter" CompanyID="0" PluginID="136" PluginType="3"/>
+				<Effect Name="New_Wwise_Compressor" ID="{B1C3C4CA-7363-402B-806C-9E06CE3F6CF6}" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3"/>
+				<Effect Name="New_Wwise_Parametric_EQ_02" ID="{05F884FD-F02F-40DC-B18D-7947E6CB4550}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3"/>
+				<Effect Name="New_Wwise_Compressor_01" ID="{01A71268-A290-4513-8AE3-9EC8C765A4F5}" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3"/>
+				<Effect Name="New_Wwise_Compressor_02" ID="{C4045955-308C-42DC-BF92-0C6451390A0D}" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3"/>
+				<Effect Name="New_Wwise_Compressor_03" ID="{43D99E25-BBCF-4CF2-B494-95EA0D49EE4A}" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3"/>
+				<Effect Name="New_Wwise_Guitar_Distortion_02" ID="{EF50EC10-0265-49AD-81AD-8FB6A425F826}" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3"/>
+				<Effect Name="New_Wwise_Parametric_EQ_03" ID="{E1D487FA-4F45-4487-BC1A-DA54EA2296E5}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3"/>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

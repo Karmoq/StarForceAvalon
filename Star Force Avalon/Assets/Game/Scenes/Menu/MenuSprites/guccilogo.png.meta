@@ -1,0 +1,485 @@
+fileFormatVersion: 2
+guid: 34f9b001140e1994285db3883a6c5e25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3742031961958318940
+    second: guccilogo_0
+  - first:
+      213: 1709053773697811759
+    second: guccilogo_1
+  - first:
+      213: -8997964410511063960
+    second: guccilogo_2
+  - first:
+      213: 6001823790994511337
+    second: guccilogo_3
+  - first:
+      213: 3500134244175807669
+    second: guccilogo_4
+  - first:
+      213: -7736953942792736065
+    second: guccilogo_5
+  - first:
+      213: -8447118031451671615
+    second: guccilogo_6
+  - first:
+      213: 8433146832213006287
+    second: guccilogo_7
+  - first:
+      213: -2860132684363442876
+    second: guccilogo_8
+  - first:
+      213: 1280299838826782306
+    second: guccilogo_9
+  - first:
+      213: 3662077985704497342
+    second: guccilogo_10
+  - first:
+      213: -7258480520808687461
+    second: guccilogo_11
+  - first:
+      213: 7302355549528579312
+    second: guccilogo_12
+  - first:
+      213: -2772952355938623877
+    second: guccilogo_13
+  - first:
+      213: 2801296580362489642
+    second: guccilogo_14
+  - first:
+      213: 52926936317557199
+    second: guccilogo_15
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: guccilogo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1038
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d16ab1ae6e4f945aab52dc4bffa8b3
+      internalID: -3742031961958318940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 969
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3f784a9aef8c545b7172a939311dad
+      internalID: 1709053773697811759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917481cd47d3d9341814f5c9c3546b89
+      internalID: -8997964410511063960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 831
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f057f8db9c2cfad4e8bc3fb0c7f8cff1
+      internalID: 6001823790994511337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 762
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57c05ae16ab9cf45afc1f5b5753bc00
+      internalID: 3500134244175807669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 693
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ed57f29bf9a6a6438bcc9ccd9bec945
+      internalID: -7736953942792736065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a9b19205e677942a58219f4c9df1fa
+      internalID: -8447118031451671615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 555
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2164b4c278e942a46aff478eb51518ba
+      internalID: 8433146832213006287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 486
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3d33089ee1cd574ab09386b903e00f0
+      internalID: -2860132684363442876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 417
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6420408cbbc8b68408d93febb4210ece
+      internalID: 1280299838826782306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4fd489713eb364db191436b91b307a
+      internalID: 3662077985704497342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 279
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08e79357761164d4fbac6d987b67e9b0
+      internalID: -7258480520808687461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 210
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6230f55d722f2d4f83ba35118a59137
+      internalID: 7302355549528579312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 141
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3a2b52da2b7c9244b93ed66a619c973
+      internalID: -2772952355938623877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0efb44b372429e941ab8328f31cc6e09
+      internalID: 2801296580362489642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guccilogo_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 293
+        height: 69
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb1db69193e834499d65422e7090d73
+      internalID: 52926936317557199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 45436ad3f0db37940b926bfe7898026a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

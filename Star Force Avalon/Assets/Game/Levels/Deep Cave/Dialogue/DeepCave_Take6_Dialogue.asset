@@ -1,0 +1,338 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8912409237616259846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - F-Father.....
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: F-Father...
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-7761393700940591571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Admiral Sato - Genesis... it's cent...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: a3fa7ec0264c03747912bf638f6cfe5e, type: 2}
+  text: Genesis... it's central system... It's at the core.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-7191620666774926401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - Father... ...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: Father... I
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-2789338648372408882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Nima - Chiyori! The whole p...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: b3cff7447083f04469cd9d821e271bce, type: 2}
+  text: Chiyori! The whole place is about to blow up! Get moving!
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-1879623287306641407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Admiral Sato - Chi-... yori.....
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: a3fa7ec0264c03747912bf638f6cfe5e, type: 2}
+  text: Chi-... yori...
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03f3946add958494aae7821c4fbd8483, type: 3}
+  m_Name: DeepCave_Take6_Dialogue
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  lines:
+  - {fileID: -1879623287306641407}
+  - {fileID: -8912409237616259846}
+  - {fileID: 8481254883262599348}
+  - {fileID: -7761393700940591571}
+  - {fileID: 7827557204986994606}
+  - {fileID: -7191620666774926401}
+  - {fileID: 8937252651848808275}
+  - {fileID: 7898488677247858486}
+  - {fileID: 1751021245765053838}
+  - {fileID: 6588063785322809290}
+  - {fileID: -2789338648372408882}
+  actors: []
+  soundEventName: Take6
+--- !u!114 &1751021245765053838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Admiral Sato - You are strong enoug...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: a3fa7ec0264c03747912bf638f6cfe5e, type: 2}
+  text: You are strong enough to stop Genesis, Chiyori. You are strong enough to stop
+    Genesis, Chiyo-
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &6588063785322809290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - NOO!...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: 'NOO!
+
+'
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &7827557204986994606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Admiral Sato - Cut it off...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: a3fa7ec0264c03747912bf638f6cfe5e, type: 2}
+  text: Cut it off!
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &7898488677247858486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Admiral Sato - Go.... Now...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: a3fa7ec0264c03747912bf638f6cfe5e, type: 2}
+  text: Go.... Now.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &8481254883262599348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - Father, I'll get you...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: Father, I'll get you out of that thing! We can still fix this, maybe the tractor
+    beam will-
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &8937252651848808275
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Admiral Sato - Chiyori, I've.... I'...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: a3fa7ec0264c03747912bf638f6cfe5e, type: 2}
+  text: Chiyori, I've.... I've always cherished you.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1

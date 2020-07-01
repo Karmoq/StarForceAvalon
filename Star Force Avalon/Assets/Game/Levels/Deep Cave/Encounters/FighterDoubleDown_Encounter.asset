@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-550586381946404117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2dc8e2867b5ddc46a07e4864ef7a1ae, type: 3}
+  m_Name: Path 2
+  m_EditorClassIdentifier: 
+  pathPositions:
+  - position:
+      x: 261
+      y: -49
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 168
+      y: -46
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 86
+      y: -20
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 70
+  - position:
+      x: -271
+      y: -20
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  endMode: 2
+  rejoinIndex: 0
+  setRotation: 0
+  setSpeed: 1
+--- !u!114 &-143781220614978949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e7236fc508c0a44c8c5a202edc6ce5a, type: 3}
+  m_Name: Group 1
+  m_EditorClassIdentifier: 
+  encounter: {fileID: 11400000}
+  members:
+  - prefab: {fileID: 11400000, guid: 8a85a9f1b986ad148a764d21a4f24f65, type: 2}
+    pause: 3
+    path: {fileID: -550586381946404117}
+    pullable: 1
+    upgradeType: 2
+  - prefab: {fileID: 11400000, guid: 8a85a9f1b986ad148a764d21a4f24f65, type: 2}
+    pause: 1
+    path: {fileID: 4442599294855973734}
+    pullable: 1
+    upgradeType: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41f3a3edbe1bbe94fab860e1c6ab247a, type: 3}
+  m_Name: FighterDoubleDown_Encounter
+  m_EditorClassIdentifier: 
+  paths:
+  - {fileID: 4442599294855973734}
+  - {fileID: -550586381946404117}
+  groups:
+  - {fileID: -143781220614978949}
+--- !u!114 &4442599294855973734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2dc8e2867b5ddc46a07e4864ef7a1ae, type: 3}
+  m_Name: Path 1
+  m_EditorClassIdentifier: 
+  pathPositions:
+  - position:
+      x: 250
+      y: -83
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 152
+      y: -71
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 90
+      y: -48
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 70
+  - position:
+      x: -254
+      y: -48
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  endMode: 2
+  rejoinIndex: 0
+  setRotation: 0
+  setSpeed: 1

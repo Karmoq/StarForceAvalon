@@ -1,0 +1,186 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4678178491926019280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e7236fc508c0a44c8c5a202edc6ce5a, type: 3}
+  m_Name: Group 1
+  m_EditorClassIdentifier: 
+  encounter: {fileID: 11400000}
+  members:
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.2
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+  - prefab: {fileID: 11400000, guid: 0c0c2151c8e31d443b1c0fa67ddd01f5, type: 2}
+    pause: 0.3
+    path: {fileID: -717885392409010685}
+    pullable: 1
+    upgradeType: 3
+--- !u!114 &-717885392409010685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2dc8e2867b5ddc46a07e4864ef7a1ae, type: 3}
+  m_Name: Path 1
+  m_EditorClassIdentifier: 
+  pathPositions:
+  - position:
+      x: 264
+      y: 58
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 120
+  - position:
+      x: 187
+      y: 46
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 147
+      y: 0
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 97
+      y: -33
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: 25
+      y: 1
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: -59
+      y: 41
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: -126
+      y: -18
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: -197
+      y: -55
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  - position:
+      x: -278
+      y: 11
+      z: 0
+    waitTime: 0
+    shoot: 0
+    rotationAngle: 0
+    speed: 0
+  endMode: 2
+  rejoinIndex: 0
+  setRotation: 0
+  setSpeed: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41f3a3edbe1bbe94fab860e1c6ab247a, type: 3}
+  m_Name: TamponSwarm_Encounter
+  m_EditorClassIdentifier: 
+  paths:
+  - {fileID: -717885392409010685}
+  groups:
+  - {fileID: -4678178491926019280}

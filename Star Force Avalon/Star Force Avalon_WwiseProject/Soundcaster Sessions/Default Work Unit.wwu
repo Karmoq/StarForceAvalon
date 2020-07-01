@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{64269EE7-2E0C-4C12-AA7A-FB8BA6D7BBEC}" SchemaVersion="94">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{64269EE7-2E0C-4C12-AA7A-FB8BA6D7BBEC}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="Full Game" ID="{91794871-3096-4A76-A5D0-ABD8403008B4}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Tractorbeam_Activate" ID="{7C76D0D4-E8E3-4898-9EB9-A1CD95865017}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Tractorbeam_Deactivate" ID="{84C052DF-99BD-4790-92E7-289FE34A40DC}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Tractorbeam_EnemyPush" ID="{60B90954-B771-4BBF-95E6-15CB60543E2D}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Tractorbeam_EnemyMorph" ID="{480F8C7C-4FF8-492A-AF85-D9859F830F4D}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Tractorbeam_Absorb" ID="{7011907E-13AF-4E0E-BEAF-C9BCC78B6178}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Music_Start" ID="{69FD60EB-51BD-4F0C-A15D-66CD46C82069}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="6"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Music_Stop" ID="{71C66D9D-4619-4FB3-82D5-CF9E9D5D21CD}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="7"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Music_Break_Start" ID="{82F9F187-8E22-4938-B596-79597A109196}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="8"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Music_Break_Stop" ID="{18963091-5AF6-4103-BCFB-A05710853176}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="0" Y="9"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Laser" ID="{87BD5FF8-02C8-471A-BFFB-1A55C7A7BE2C}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Homing" ID="{62807A50-3711-4623-A42A-F2E7BFD98255}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Rocket_Launch" ID="{8A6BC731-83CA-4446-9D7A-B3565BE1457A}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_Rocket_Explode" ID="{62309CB7-E2FB-4EDD-A10C-84FE39194196}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Weapon_HitConfirm" ID="{0F759ABC-AD77-447E-A67C-3B115AF0133F}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Switch_Resets" ID="{D814D0F1-F8E3-4089-B8D3-5A13FE34E523}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="6"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Dialogue_Duck_On" ID="{D0AA10D0-4C67-4C29-ABD7-C670E31E105F}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="7"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Dialogue_Duck_Off" ID="{DA53ED9C-CE24-4FA0-A3FF-0299C3DEB4B1}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="1" Y="8"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Ship_ChangeWeapon" ID="{6A290EF7-0742-4C36-AB16-56819159E741}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Ship_Collision" ID="{AB930151-2CDF-40B9-85DC-AF1D3D3D69A4}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Ship_Hit" ID="{7C0B7C54-FC27-4390-B8E9-C039CF5E9D6A}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Chiyori_Ship_Explosion" ID="{D80B99A3-0625-401A-9B39-7B550940EF1A}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Take1" ID="{08F0E8DE-DF61-46A4-86A7-10A12B3CDD43}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="6"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Take2" ID="{EFF0CB83-7322-4765-A106-0FD683DC2CC0}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="7"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Take3" ID="{581C8C3C-629E-479B-B41F-4CCB794B0DF3}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="8"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Take4" ID="{445D642A-CFF8-4E4B-BA23-F9B3E08640DE}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="9"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Take5" ID="{8A56E90F-4DCE-4446-81F0-0CD4B523D030}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="10"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Take6" ID="{BD328572-77F6-4CA5-A21F-2AE291975336}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="2" Y="11"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Menu_Music_Start" ID="{63CE591E-0EEE-4DD6-9BAB-4F16326A3DED}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="3" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Menu_Music_Stop" ID="{155405E5-6B0A-4755-B92C-49D8671774CF}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="3" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Dialogue_Resets" ID="{DC66E2E1-A150-4F5C-B36B-DAB3B3B82617}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="3" Y="6"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Dialogue_Reset_Take1" ID="{38F2F48C-D3F4-48D8-9A33-FA9C698BF1D3}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="3" Y="7"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Enemy_Explosion_Small" ID="{6ADA4B04-63CC-4000-83E6-D67549A4F306}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="4" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Enemy_Explosion_Medium" ID="{EAD5B533-B512-4BE4-8B42-142525157FD6}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="4" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Enemy_Explosion_Big" ID="{96C01E78-3D3B-4E83-85DD-DB6CEB21A913}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="4" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SpaceTampon_Laser" ID="{1A6E4C15-5E0D-42D1-B9A8-0395868A5A7B}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Spacefly_Laser" ID="{9FF36468-D6C1-439B-A851-BEBDBDF80CB6}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Turret_Laser" ID="{B2606FF0-B939-4C73-B233-0B55D66847B1}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Flaupe_Engage" ID="{A6316E08-9C1A-4C46-ABAD-EBFB97C0AB6E}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Hugger_Hug" ID="{9DCD048D-1F87-4BAD-9B74-D8709521F6FE}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Digger_Leap" ID="{B83350EE-20AA-42F3-9B72-7994A24A8885}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="5"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stomper_StartClosing" ID="{2781E7A5-2D22-4B16-9137-DB7519CA4ED4}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="6"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="ShieldEnemy_Parry" ID="{3B95E6E2-CA22-46A5-8901-78D336E13357}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="7"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Testenemy_Laser" ID="{2E47E8BF-E8D8-460E-9C52-26C51C2EAC68}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="5" Y="8"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Spawn_Fighter" ID="{75F692B6-78B9-4C6A-8CDC-8FBEA26B640D}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="6" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Hugger_Hug_Stop" ID="{E29D8D15-E5EE-4F97-A408-C7A7ADA3FBD7}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="6" Y="4"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stomper_Wump" ID="{CEB6D8BC-F2F0-40B3-A01F-03FBEA7F8D37}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="6" Y="6"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Testenemy_Load" ID="{FF2B6AB8-0DB5-4EF3-8257-B06B422B4BCD}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="6" Y="8"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Boss_Breathe" ID="{35365201-2BD4-4CFD-91FE-A90409F81580}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="8" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Boss_Breathe_Stop" ID="{8569E4B7-F1E5-4721-90C1-A142FBB03A21}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="8" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Boss_Laser" ID="{C0C68300-71C1-4B8F-81AB-892412EE8CED}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="9" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Boss_MoveUp" ID="{69628C05-6207-4C20-9076-DB66A9D8A85D}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="9" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Boss_MoveDown" ID="{903758E6-3A12-4806-BCAA-9DEE62FDA3E9}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="9" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Boss_Part_Destroyed" ID="{D4B2FC45-4039-4E1D-B285-C8FDA82C8EED}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="9" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Boss_Explode" ID="{53D486A8-8EE4-44F2-8995-CD34E258D30B}" WorkUnitID="{59801CB0-8CE9-418C-BF80-7972B2F9DB58}"/>
+							<Position X="9" Y="4"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="Dialogue_Leveling" ID="{E7A4704A-B1EE-40D1-A271-349317B18DDB}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Music_Filter" ID="{D27F34A9-6497-413D-965E-17F872552C63}"/>
+							<Value>0</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="SFX_Volume" ID="{692158A0-C12E-4217-9786-BB3966F776AF}"/>
+							<Value>66</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Player_Health" ID="{DD9109FC-B50E-42F4-8069-90314857F8DC}"/>
+							<Value>1.05465763683516E-311</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Speedup_Intro_Layer2" ID="{BDB9AFAA-5197-42FA-A081-BF1E654BB7D9}"/>
+							<Value>0</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="SpeedUp_Intro_Layer1" ID="{5AC18455-9EDD-4325-910D-B8BEE0E5A50C}"/>
+							<Value>0</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Music_Volume" ID="{FBA2BE5D-75D8-447B-AA57-BE0C667D4CD2}"/>
+							<Value>66</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Cancer" ID="{1DA3F2DA-6D55-469E-9A68-7D1944A47F28}"/>
+							<Value>1</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Dialogue_Volume" ID="{4BBC865D-3A85-49B9-A4A4-874D997BC184}"/>
+							<Value>66</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="Tractor_Energy" ID="{BE20629A-CE87-4A89-9DAE-7F6216744300}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="SpeedUp_Intro_Layer3" ID="{B4CBBDF8-999F-4FA8-B34A-0CF95080629B}"/>
+							<Value>0</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="Dead" ID="{8F2095CB-4C7E-434C-BC93-4E58D747FC1F}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Defeat" ID="{D8C115A7-9BAD-4868-9F36-E4F77992600E}"/>
+						<CurrentSwitchRef Name="Defeat" ID="{5801A51C-14C8-4578-938B-42AC1548E778}"/>
+						<CurrentSwitchRef Name="Mechacave" ID="{4AF22030-E6F1-43C9-9E9C-2E09B51B523D}"/>
+						<CurrentSwitchRef Name="Defeat" ID="{49C79373-86A8-4F9C-9CF3-30D5F256ECEC}"/>
+						<CurrentSwitchRef Name="Defeat" ID="{A8735784-693D-4937-83FA-81AC69966AC5}"/>
+						<CurrentSwitchRef Name="WLevel1" ID="{DA92BBF1-9014-43CD-AC8A-298EC12431B0}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

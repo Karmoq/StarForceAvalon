@@ -9,66 +9,1551 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 02a00660e3216e144bb44144ac6b604b, type: 3}
+  m_Script: {fileID: 11500000, guid: d5b6913b4600c684897155d2fa7f1108, type: 3}
   m_Name: AkWwiseProjectData
   m_EditorClassIdentifier: 
   AcousticTextureWwu:
   - PhysicalPath: Virtual Acoustics\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: dd51f9a413bc15419d290a80acba0f70
+    guid: 556e9b0366f00b4289dc1d59a24a3483
     GuidInternal: 
-    m_lastTime: -8586312837721547075
+    m_lastTime: -8586322524606717681
     List: []
   AuxBusWwu:
   - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: d3cba26de4b0a242a10c8778e84f7347
+    guid: 22a300f6ddfc42418a5083ba3ec3df3f
     GuidInternal: 
-    m_lastTime: -8586312837722056040
+    m_lastTime: -8586322525613146250
     List: []
   BankWwu:
   - PhysicalPath: SoundBanks\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: cee99948f355aa43a0f240c58979bd71
+    guid: ea4b95e09a215143bee2776e24213266
     GuidInternal: 
-    m_lastTime: -8586312837721936335
-    List: []
+    m_lastTime: -8586322524607286157
+    List:
+    - name: Main_Soundbank
+      guid: 4c0b8523c9f4614381c92fc10e5fd8ee
+      id: 2228651116
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Main_Soundbank
+        ObjectType: 7
+      Path: Default Work Unit\Main_Soundbank
   EventWwu:
   - PhysicalPath: Events\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: 754377093d87a74f86083f5d93fd2c36
+    guid: b01c8059e98c8c41bf807972b2f9db58
     GuidInternal: 
-    m_lastTime: -8586312837722165989
-    List: []
+    m_lastTime: -8586322525613301042
+    List:
+    - name: Boss_Breathe
+      guid: 01523635d42bfd4c91fea90409f81580
+      id: 1593421872
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Breathe
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Breathe
+      maxAttenuation: 520000000
+      maxDuration: -1
+      minDuration: -1
+    - name: Boss_Breathe_Stop
+      guid: b7e46985e5f1214790c1a142fbb03a21
+      id: 2821386815
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Breathe_Stop
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Breathe_Stop
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Boss_Explode
+      guid: a886d453e48ef2448995cd34e258d30b
+      id: 2895763332
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Explode
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Explode
+      maxAttenuation: 520000000
+      maxDuration: 22391396
+      minDuration: 22391396
+    - name: Boss_Hinge_Destroyed
+      guid: 23ef6f214c4b8a48825daf746c7a0110
+      id: 160363430
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Hinge_Destroyed
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Hinge_Destroyed
+      maxAttenuation: 520000000
+      maxDuration: 2977077
+      minDuration: 2007770
+    - name: Boss_Laser
+      guid: 0083c6c0c1718f4b81ab892412ee8ced
+      id: 386697530
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Laser
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Laser
+      maxAttenuation: 520000000
+      maxDuration: 1907027
+      minDuration: 1533921
+    - name: Boss_Leg_Destroyed
+      guid: d1510156bfd9cb41b7cf1750a94cb4ad
+      id: 682213051
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Leg_Destroyed
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Leg_Destroyed
+      maxAttenuation: 520000000
+      maxDuration: 2977077
+      minDuration: 2206918
+    - name: Boss_MoveDown
+      guid: e6583790123a0648bcaa9dee62fda3e9
+      id: 3563553502
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_MoveDown
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_MoveDown
+      maxAttenuation: 520000000
+      maxDuration: 990000
+      minDuration: 990000
+    - name: Boss_MoveUp
+      guid: 058c62690762204c9076db66a9d8a85d
+      id: 991928837
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_MoveUp
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_MoveUp
+      maxAttenuation: 520000000
+      maxDuration: 1100000
+      minDuration: 1100000
+    - name: Boss_Part_Destroyed
+      guid: 45fcb2d439401d4eb285c8fda82c8eed
+      id: 3294757062
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Part_Destroyed
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Part_Destroyed
+      maxAttenuation: 520000000
+      maxDuration: 2593679
+      minDuration: 2206918
+    - name: Boss_Shield_Destroyed
+      guid: e0de643a591ac94086746a7f30a79b30
+      id: 244905490
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Shield_Destroyed
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Shield_Destroyed
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Boss_Shield_Disabled
+      guid: 04a3f885928a7a458ec62957ae741184
+      id: 142478557
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss
+        ObjectType: 4
+      - ElementName: Boss_Shield_Disabled
+        ObjectType: 3
+      Path: Default Work Unit\Boss\Boss_Shield_Disabled
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Cancer_Off
+      guid: f6af18fcae645a45a81dfff9afb15d08
+      id: 397192223
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Cancer_Off
+        ObjectType: 3
+      Path: Default Work Unit\Cancer_Off
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Cancer_On
+      guid: 65bea9960754bf448ece366609c91533
+      id: 1511559499
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Cancer_On
+        ObjectType: 3
+      Path: Default Work Unit\Cancer_On
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Chiyori_Hyperdrive_Stop
+      guid: 50ef542e71d9bf45813564f915dbb173
+      id: 3564255110
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Hyperdrive_Stop
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Hyperdrive_Stop
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Chiyori_Ship_ChangeWeapon
+      guid: f70e296a4207364cab1656819159e741
+      id: 2743008398
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Ship_ChangeWeapon
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Ship_ChangeWeapon
+      maxAttenuation: 0
+      maxDuration: 500440
+      minDuration: 472352
+    - name: Chiyori_Ship_Collision
+      guid: 510193abdf2cb94085dcaf1d3d3d69a4
+      id: 2813380042
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Ship_Collision
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Ship_Collision
+      maxAttenuation: 520000000
+      maxDuration: 2500000
+      minDuration: 1984251
+    - name: Chiyori_Ship_Explosion
+      guid: a3990bd825061a409b397b550940ef1a
+      id: 4209570987
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Ship_Explosion
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Ship_Explosion
+      maxAttenuation: 520000000
+      maxDuration: 3577185
+      minDuration: 2866912
+    - name: Chiyori_Ship_Hit
+      guid: 547c0b7c27fc9043b8e9c039cf5e9d6a
+      id: 3683751333
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Ship_Hit
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Ship_Hit
+      maxAttenuation: 520000000
+      maxDuration: 1414214
+      minDuration: 934322
+    - name: Chiyori_Weapon_HitConfirm
+      guid: bc9a750f77ad7e44a67c3b115af0133f
+      id: 2981685141
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_HitConfirm
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_HitConfirm
+      maxAttenuation: 520000000
+      maxDuration: 500000
+      minDuration: 485766
+    - name: Chiyori_Weapon_Homing
+      guid: 507a806211372346a42af2e7bfd98255
+      id: 783061648
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Homing
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Homing
+      maxAttenuation: 520000000
+      maxDuration: 1235067
+      minDuration: 1235067
+    - name: Chiyori_Weapon_Laser
+      guid: f85fbd87c8021a47bffb1a55c7a7be2c
+      id: 4265073105
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Laser
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Laser
+      maxAttenuation: 520000000
+      maxDuration: 727850
+      minDuration: 295930
+    - name: Chiyori_Weapon_Rocket_Explode
+      guid: b79c3062fbe2dd4ea10c84fe39194196
+      id: 1348165034
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Rocket_Explode
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Rocket_Explode
+      maxAttenuation: 520000000
+      maxDuration: 2519842
+      minDuration: 1000000
+    - name: Chiyori_Weapon_Rocket_Launch
+      guid: 31c76b8aca8346449d7ab3565be1457a
+      id: 3084765370
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Rocket_Launch
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Rocket_Launch
+      maxAttenuation: 480000000
+      maxDuration: 2669680
+      minDuration: 1237783
+    - name: Chiyori_Weapon_Tractorbeam_Absorb
+      guid: 7e901170af130e4ebeafc9bcc78b6178
+      id: 511994276
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Tractorbeam_Absorb
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Tractorbeam_Absorb
+      maxAttenuation: 0
+      maxDuration: 1414214
+      minDuration: 1000000
+    - name: Chiyori_Weapon_Tractorbeam_Activate
+      guid: d4d0767ce3e898489eb9a1cd95865017
+      id: 751495972
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Tractorbeam_Activate
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Tractorbeam_Activate
+      maxAttenuation: 520000000
+      maxDuration: -1
+      minDuration: -1
+    - name: Chiyori_Weapon_Tractorbeam_Deactivate
+      guid: df52c084bd99904792e7289fe34a40dc
+      id: 3510014581
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Tractorbeam_Deactivate
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Tractorbeam_Deactivate
+      maxAttenuation: 520000000
+      maxDuration: 840896
+      minDuration: 840896
+    - name: Chiyori_Weapon_Tractorbeam_EnemyMorph
+      guid: 7c8c0f48f84f2a49af85d9859f830f4d
+      id: 2917431833
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Tractorbeam_EnemyMorph
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Tractorbeam_EnemyMorph
+      maxAttenuation: 0
+      maxDuration: 1389161
+      minDuration: 1311194
+    - name: Chiyori_Weapon_Tractorbeam_EnemyPush
+      guid: 5409b96071b7bf4b95e615cb60543e2d
+      id: 1388926569
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Chiyori
+        ObjectType: 4
+      - ElementName: Chiyori_Weapon_Tractorbeam_EnemyPush
+        ObjectType: 3
+      Path: Default Work Unit\Chiyori\Chiyori_Weapon_Tractorbeam_EnemyPush
+      maxAttenuation: 520000000
+      maxDuration: 2207487
+      minDuration: 1966648
+    - name: Dialogue_Chiyori_Placeholder
+      guid: 35be494d4a998847a0c8983d95b19e52
+      id: 2550422041
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Placholder
+        ObjectType: 4
+      - ElementName: Dialogue_Chiyori_Placeholder
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Placholder\Dialogue_Chiyori_Placeholder
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Dialogue_ComOfficer_Placeholder
+      guid: 2451498e82fbde42ad20d5a7ba4a7b41
+      id: 1887473091
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Placholder
+        ObjectType: 4
+      - ElementName: Dialogue_ComOfficer_Placeholder
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Placholder\Dialogue_ComOfficer_Placeholder
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Dialogue_Duck_Off
+      guid: 9ced53da24cea04fa3ff0299c3deb4b1
+      id: 4129949991
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Dialogue_Duck_Off
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Dialogue_Duck_Off
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Dialogue_Duck_On
+      guid: d010aad0674c294cabd7c670e31e105f
+      id: 1317330515
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Dialogue_Duck_On
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Dialogue_Duck_On
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Dialogue_Reset_Take1
+      guid: 8cf4f238f4d3d8489a33fa9c698bf1d3
+      id: 2574367624
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Dialogue_Reset_Take1
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Dialogue_Reset_Take1
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Dialogue_Resets
+      guid: e1e266dc50a15c4fb36bdab3b3b82617
+      id: 3151412842
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Dialogue_Resets
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Dialogue_Resets
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Dialogue_Stop_Placeholder
+      guid: 4d1cb405a176ad48ab9bafa392d68f0b
+      id: 3178209872
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Placholder
+        ObjectType: 4
+      - ElementName: Dialogue_Stop_Placeholder
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Placholder\Dialogue_Stop_Placeholder
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Digger_Leap
+      guid: ee5033b8aa20f3429b727994a24a8885
+      id: 3471876900
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Digger_Leap
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Digger_Leap
+      maxAttenuation: 520000000
+      maxDuration: 1418036
+      minDuration: 1263326
+    - name: Enemy_Explosion_Big
+      guid: 781ec0963b3d834e85dddb6ceb21a913
+      id: 220044588
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Enemy_Explosion_Big
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Enemy_Explosion_Big
+      maxAttenuation: 520000000
+      maxDuration: 2977077
+      minDuration: 2000000
+    - name: Enemy_Explosion_Medium
+      guid: 33b5d5ea12b5e44b8b42142525157fd6
+      id: 3467347659
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Enemy_Explosion_Medium
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Enemy_Explosion_Medium
+      maxAttenuation: 520000000
+      maxDuration: 2075458
+      minDuration: 1698800
+    - name: Enemy_Explosion_Small
+      guid: 044bda6acc63004083e6d67549a4f306
+      id: 153724651
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Enemy_Explosion_Small
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Enemy_Explosion_Small
+      maxAttenuation: 520000000
+      maxDuration: 1054563
+      minDuration: 838864
+    - name: Flaupe_Engage
+      guid: 086e31a61a9c464cabadebfb97c0ab6e
+      id: 3481436878
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Flaupe_Engage
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Flaupe_Engage
+      maxAttenuation: 520000000
+      maxDuration: 1224054
+      minDuration: 656349
+    - name: Hugger_Hug
+      guid: 8d04cd9d871fad4b9b74d8709521f6fe
+      id: 547228622
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Hugger_Hug
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Hugger_Hug
+      maxAttenuation: 520000000
+      maxDuration: 3449022
+      minDuration: 3113458
+    - name: Hugger_Hug_Stop
+      guid: 158d9de2eee5974fa408c7a7ada3fbd7
+      id: 2604272141
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Hugger_Hug_Stop
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Hugger_Hug_Stop
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Menu_Enter
+      guid: ae04bda84c88f54a83736a6d729d7a68
+      id: 1952436935
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Menu
+        ObjectType: 4
+      - ElementName: Menu_Enter
+        ObjectType: 3
+      Path: Default Work Unit\Menu\Menu_Enter
+      maxAttenuation: 520000000
+      maxDuration: 901121
+      minDuration: 901121
+    - name: Menu_Hover
+      guid: b72826e4204a7e45b200e290b2f9d8e8
+      id: 309439191
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Menu
+        ObjectType: 4
+      - ElementName: Menu_Hover
+        ObjectType: 3
+      Path: Default Work Unit\Menu\Menu_Hover
+      maxAttenuation: 520000000
+      maxDuration: 100000
+      minDuration: 100000
+    - name: Menu_Music_Start
+      guid: 1e59ce63ee0ed64d9bab4f16326a3ded
+      id: 777069945
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Menu
+        ObjectType: 4
+      - ElementName: Menu_Music_Start
+        ObjectType: 3
+      Path: Default Work Unit\Menu\Menu_Music_Start
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Menu_Music_Stop
+      guid: e50554150a6b5547b92c49d8671774cf
+      id: 3487878355
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Menu
+        ObjectType: 4
+      - ElementName: Menu_Music_Stop
+        ObjectType: 3
+      Path: Default Work Unit\Menu\Menu_Music_Stop
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Menu_Quit
+      guid: 6b98ff4e5852194c8853c7ca32d2da7e
+      id: 2776193354
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Menu
+        ObjectType: 4
+      - ElementName: Menu_Quit
+        ObjectType: 3
+      Path: Default Work Unit\Menu\Menu_Quit
+      maxAttenuation: 520000000
+      maxDuration: 1251604
+      minDuration: 851917
+    - name: Menu_Return
+      guid: 179a0b88858b794bab9896c2d2a00e05
+      id: 3664790941
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Menu
+        ObjectType: 4
+      - ElementName: Menu_Return
+        ObjectType: 3
+      Path: Default Work Unit\Menu\Menu_Return
+      maxAttenuation: 520000000
+      maxDuration: 1251604
+      minDuration: 1251604
+    - name: Menu_Start
+      guid: cc3a172e66072144a94be64b111d2804
+      id: 3908297853
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Menu
+        ObjectType: 4
+      - ElementName: Menu_Start
+        ObjectType: 3
+      Path: Default Work Unit\Menu\Menu_Start
+      maxAttenuation: 520000000
+      maxDuration: 1800000
+      minDuration: 1800000
+    - name: Music_Break_Start
+      guid: 87f1f982228e3849b59679597a109196
+      id: 1743757495
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: Music_Break_Start
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\Music_Break_Start
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Music_Break_Stop
+      guid: 91309618f65a0341bcfba05710853176
+      id: 4171118621
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: Music_Break_Stop
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\Music_Break_Stop
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Music_Start
+      guid: eb60fd69bd510c4fa15d66cd46c82069
+      id: 3725903807
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: Music_Start
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\Music_Start
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Music_Stop
+      guid: 9d6dc6711946b34f82d5cf9e9d5d21cd
+      id: 3227181061
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: Music_Stop
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\Music_Stop
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Player_Dead
+      guid: 478c17cc84820c4195b800b848919622
+      id: 2226114503
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: Player_Dead
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\Player_Dead
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: ShieldEnemy_Parry
+      guid: e2e6953b22caa546890178d336e13357
+      id: 1674481537
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: ShieldEnemy_Parry
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\ShieldEnemy_Parry
+      maxAttenuation: 520000000
+      maxDuration: 500000
+      minDuration: 500000
+    - name: Spacefly_Laser
+      guid: 6864f39fc1d69b43a851bebdbdf80cb6
+      id: 2771438100
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Spacefly_Laser
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Spacefly_Laser
+      maxAttenuation: 520000000
+      maxDuration: 943874
+      minDuration: 707107
+    - name: SpaceTampon_Laser
+      guid: 154c6e1a0d5ed142b9a80395868a5a7b
+      id: 2897200376
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: SpaceTampon_Laser
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\SpaceTampon_Laser
+      maxAttenuation: 520000000
+      maxDuration: 532535
+      minDuration: 308271
+    - name: Spawn_Fighter
+      guid: b692f675b9786a4c8cdc8fbea26b640d
+      id: 224413404
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Spawn_Fighter
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Spawn_Fighter
+      maxAttenuation: 520000000
+      maxDuration: 1781797
+      minDuration: 0
+    - name: SpeedUp_Music_Intro_Layer1_Activate
+      guid: 7645d42e5547ee4aa129bb8e1ddd2229
+      id: 698492163
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: SpeedUp_Music
+        ObjectType: 4
+      - ElementName: SpeedUp_Music_Intro_Layer1_Activate
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\SpeedUp_Music\SpeedUp_Music_Intro_Layer1_Activate
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: SpeedUp_Music_Intro_Layer1_Deactivate
+      guid: 81eea4a03ae11648a758241b0aa43b18
+      id: 876146170
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: SpeedUp_Music
+        ObjectType: 4
+      - ElementName: SpeedUp_Music_Intro_Layer1_Deactivate
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\SpeedUp_Music\SpeedUp_Music_Intro_Layer1_Deactivate
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: SpeedUp_Music_Intro_Layer2_Activate
+      guid: 33e7e3f533811f499666d797439809c6
+      id: 873740414
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: SpeedUp_Music
+        ObjectType: 4
+      - ElementName: SpeedUp_Music_Intro_Layer2_Activate
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\SpeedUp_Music\SpeedUp_Music_Intro_Layer2_Activate
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: SpeedUp_Music_Intro_Layer2_Deactivate
+      guid: 006215dc7c680c4dab0a7c623357c806
+      id: 1442714815
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: SpeedUp_Music
+        ObjectType: 4
+      - ElementName: SpeedUp_Music_Intro_Layer2_Deactivate
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\SpeedUp_Music\SpeedUp_Music_Intro_Layer2_Deactivate
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: SpeedUp_Music_Intro_Layer3_Activate
+      guid: bf246669a260cf48804bcaa5a451ee20
+      id: 690392525
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: SpeedUp_Music
+        ObjectType: 4
+      - ElementName: SpeedUp_Music_Intro_Layer3_Activate
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\SpeedUp_Music\SpeedUp_Music_Intro_Layer3_Activate
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: SpeedUp_Music_Intro_Layer3_Deactivate
+      guid: 82381865a5d3a6409eab0bad3e6abbbc
+      id: 517427196
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: SpeedUp_Music
+        ObjectType: 4
+      - ElementName: SpeedUp_Music_Intro_Layer3_Deactivate
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\SpeedUp_Music\SpeedUp_Music_Intro_Layer3_Deactivate
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: SpeedUp_Music_Overdrive
+      guid: 01b9511f14e52748b8c1374250eddebd
+      id: 2713181638
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: SpeedUp_Music
+        ObjectType: 4
+      - ElementName: SpeedUp_Music_Overdrive
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\SpeedUp_Music\SpeedUp_Music_Overdrive
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Stomper_OpenAll
+      guid: 563dd50c432c6b4881fa75642648f9a3
+      id: 4099900305
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Stomper_OpenAll
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Stomper_OpenAll
+      maxAttenuation: 520000000
+      maxDuration: 1604757
+      minDuration: 1514689
+    - name: Stomper_StartClosing
+      guid: a5e78127222d164b9137db7519ca4ed4
+      id: 428257361
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Stomper_StartClosing
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Stomper_StartClosing
+      maxAttenuation: 520000000
+      maxDuration: 1604757
+      minDuration: 1514689
+    - name: Stomper_Wump
+      guid: bcd8b6cef0f2b340a01f03fbea7f8d37
+      id: 2637962671
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Stomper_Wump
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Stomper_Wump
+      maxAttenuation: 520000000
+      maxDuration: 1342742
+      minDuration: 1267380
+    - name: Switch_Resets
+      guid: f1d014d8e3f88940b8d35a13fe34e523
+      id: 768619628
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music Interactive
+        ObjectType: 4
+      - ElementName: Switch_Resets
+        ObjectType: 3
+      Path: Default Work Unit\Music Interactive\Switch_Resets
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
+    - name: Take1
+      guid: dee8f00861dfa44686a710a12b3cdd43
+      id: 1328806813
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Take1
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Take1
+      maxAttenuation: 0
+      maxDuration: 3983918
+      minDuration: 721361
+    - name: Take2
+      guid: 83cbf0ef22736547a1060fd683dc2cc0
+      id: 1328806814
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Take2
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Take2
+      maxAttenuation: 0
+      maxDuration: 3647585
+      minDuration: 1271882
+    - name: Take3
+      guid: 3c8c1c589e629b47b41f4ccb794b0df3
+      id: 1328806815
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Take3
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Take3
+      maxAttenuation: 0
+      maxDuration: 4990189
+      minDuration: 918570
+    - name: Take4
+      guid: 2a645d44f8cf4b4eba23f9b3e08640de
+      id: 1328806808
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Take4
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Take4
+      maxAttenuation: 0
+      maxDuration: 3713189
+      minDuration: 928729
+    - name: Take5
+      guid: 0fe9568ace4d464481f00cd4b523d030
+      id: 1328806809
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Take5
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Take5
+      maxAttenuation: 0
+      maxDuration: 8656518
+      minDuration: 730000
+    - name: Take6
+      guid: 728532bdf677a54ca21f2ae291975336
+      id: 1328806810
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Take6
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Take6
+      maxAttenuation: 0
+      maxDuration: 10450000
+      minDuration: 770000
+    - name: Testenemy_Laser
+      guid: bfe8472ed8e80e469c5226c51c2eac68
+      id: 2951660195
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Testenemy_Laser
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Testenemy_Laser
+      maxAttenuation: 520000000
+      maxDuration: 943874
+      minDuration: 793701
+    - name: Testenemy_Load
+      guid: b86a2bffb50df34e8257b06b422b4bcd
+      id: 3620007510
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Testenemy_Load
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Testenemy_Load
+      maxAttenuation: 520000000
+      maxDuration: 943874
+      minDuration: 840896
+    - name: Transmission_Start
+      guid: 32581fa1ee2d2e4e828662205ac96488
+      id: 990878056
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue
+        ObjectType: 4
+      - ElementName: Placholder
+        ObjectType: 4
+      - ElementName: Transmission_Start
+        ObjectType: 3
+      Path: Default Work Unit\Dialogue\Placholder\Transmission_Start
+      maxAttenuation: 0
+      maxDuration: 943874
+      minDuration: 793701
+    - name: Turret_Laser
+      guid: f06f60b239b9734cb2330b55d66847b1
+      id: 3517346539
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Enemy
+        ObjectType: 4
+      - ElementName: Turret_Laser
+        ObjectType: 3
+      Path: Default Work Unit\Enemy\Turret_Laser
+      maxAttenuation: 520000000
+      maxDuration: 2244924
+      minDuration: 1887748
+    - name: Warning_Start
+      guid: 2edaa1b4bb87b64cb11de040c20cdb8d
+      id: 2210195470
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Misc
+        ObjectType: 4
+      - ElementName: Warning_Start
+        ObjectType: 3
+      Path: Default Work Unit\Misc\Warning_Start
+      maxAttenuation: 520000000
+      maxDuration: -1
+      minDuration: -1
+    - name: Warning_Stop
+      guid: 7e2c80b9c3eece4eaf8fdf866d831718
+      id: 3816371054
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Misc
+        ObjectType: 4
+      - ElementName: Warning_Stop
+        ObjectType: 3
+      Path: Default Work Unit\Misc\Warning_Stop
+      maxAttenuation: 0
+      maxDuration: 0
+      minDuration: 0
   RtpcWwu:
   - PhysicalPath: Game Parameters\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: 39ca2d0e684d324590e9ad08985abb82
+    guid: 563d64fdb5df6c47a874b8b0871c3d7e
     GuidInternal: 
-    m_lastTime: -8586312837722125857
-    List: []
+    m_lastTime: -8586322525613271122
+    List:
+    - name: Cancer
+      guid: daf2a31d556d9e469a687d1944a47f28
+      id: 2760337085
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Cancer
+        ObjectType: 13
+      Path: Default Work Unit\Cancer
+    - name: Dialogue_Leveling
+      guid: 4a70a4e7eeb1d140a271349317b18ddb
+      id: 2968076988
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue_Leveling
+        ObjectType: 13
+      Path: Default Work Unit\Dialogue_Leveling
+    - name: Dialogue_Volume
+      guid: 5d86bc4b853ab949a4a4874d997bc184
+      id: 725232568
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Dialogue_Volume
+        ObjectType: 13
+      Path: Default Work Unit\Dialogue_Volume
+    - name: Music_Filter
+      guid: a9347fd297643d41965e17f872552c63
+      id: 782125883
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music_Filter
+        ObjectType: 13
+      Path: Default Work Unit\Music_Filter
+    - name: Music_Volume
+      guid: 5dbea2fbd8757b44aa57be0c667d4cd2
+      id: 1006694123
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music_Volume
+        ObjectType: 13
+      Path: Default Work Unit\Music_Volume
+    - name: Player_Health
+      guid: fc0991dd0eb5f442806990314857f8dc
+      id: 215992295
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Player_Health
+        ObjectType: 13
+      Path: Default Work Unit\Player_Health
+    - name: SFX_Volume
+      guid: a05821692ec117429786bb3966f776af
+      id: 1564184899
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX_Volume
+        ObjectType: 13
+      Path: Default Work Unit\SFX_Volume
+    - name: SpeedUp_Intro_Layer1
+      guid: 5584c15add9e2543910db8bee0e5a50c
+      id: 2699248609
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SpeedUp_Intro_Layer1
+        ObjectType: 13
+      Path: Default Work Unit\SpeedUp_Intro_Layer1
+    - name: Speedup_Intro_Layer2
+      guid: aaafb9bd9751fa42a081bf1e654bb7d9
+      id: 2699248610
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Speedup_Intro_Layer2
+        ObjectType: 13
+      Path: Default Work Unit\Speedup_Intro_Layer2
+    - name: SpeedUp_Intro_Layer3
+      guid: f8bdcbb49f99a84fb34a0cf95080629b
+      id: 2699248611
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SpeedUp_Intro_Layer3
+        ObjectType: 13
+      Path: Default Work Unit\SpeedUp_Intro_Layer3
+    - name: Tractor_Energy
+      guid: 9a6220be87ce894a9dae7f6216744300
+      id: 1239700701
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Tractor_Energy
+        ObjectType: 13
+      Path: Default Work Unit\Tractor_Energy
   StateWwu:
   - PhysicalPath: States\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: ce80dba34de3cc45ab5806b2adee45eb
+    guid: 829c9d635475474ead517d256080dc25
     GuidInternal: 
-    m_lastTime: -8586312837721616895
-    List: []
+    m_lastTime: -8586322524606797465
+    List:
+    - name: Player_Health
+      guid: e2cf0334bbff36439762cb2059a4f921
+      id: 215992295
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Player_Health
+        ObjectType: 9
+      Path: Default Work Unit\Player_Health
+      values:
+      - name: Dead
+        guid: cb95208f7e4c4c43bc934e58d747fc1f
+        id: 2044049779
+        PathAndIcons:
+        - ElementName: Dead
+          ObjectType: 8
+      - name: Low
+        guid: e569ef0fa11c1346b6cbe7db9f61b514
+        id: 545371365
+        PathAndIcons:
+        - ElementName: Low
+          ObjectType: 8
+      - name: None
+        guid: f54553816586664cab80db1277e31d1f
+        id: 748895195
+        PathAndIcons:
+        - ElementName: None
+          ObjectType: 8
+      - name: Normal
+        guid: 13edb70370f5cd44b5cf9b13853a6f12
+        id: 1160234136
+        PathAndIcons:
+        - ElementName: Normal
+          ObjectType: 8
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
   SwitchWwu:
   - PhysicalPath: Switches\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: 4553b4c0883d4c40b7f628e451a621c2
+    guid: 43589d04b07e054380b292dad3c5c9c8
     GuidInternal: 
-    m_lastTime: -8586312837721586969
-    List: []
+    m_lastTime: -8586322524606767544
+    List:
+    - name: BossFight_Status
+      guid: 26e47599052f8949b1fdd53031f19581
+      id: 3760627133
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: BossFight_Status
+        ObjectType: 11
+      Path: Default Work Unit\BossFight_Status
+      values:
+      - name: Defeat
+        guid: 7393c749a8869c4f9cf330d5f256ecec
+        id: 1593864692
+        PathAndIcons:
+        - ElementName: Defeat
+          ObjectType: 10
+      - name: Start
+        guid: 2ac351e77f79c94e888363d1c3a25959
+        id: 1281810935
+        PathAndIcons:
+        - ElementName: Start
+          ObjectType: 10
+      - name: Victory
+        guid: af00d7339e6fe74582760442a3b4b4cb
+        id: 2716678721
+        PathAndIcons:
+        - ElementName: Victory
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: DeepCave_Status
+      guid: 9fa0507b25da774fa041e15d2f67dd80
+      id: 2141101713
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: DeepCave_Status
+        ObjectType: 11
+      Path: Default Work Unit\DeepCave_Status
+      values:
+      - name: Defeat
+        guid: 845773a83d69374983fa81ac69966ac5
+        id: 1593864692
+        PathAndIcons:
+        - ElementName: Defeat
+          ObjectType: 10
+      - name: Start
+        guid: 6dc26499693193489762ae3c6e880c8b
+        id: 1281810935
+        PathAndIcons:
+        - ElementName: Start
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Level_Progress
+      guid: 3a5ab311dc68ba488018e8c21ae59e85
+      id: 1038037905
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Level_Progress
+        ObjectType: 11
+      Path: Default Work Unit\Level_Progress
+      values:
+      - name: BossFight
+        guid: 703985e70c546746a4b228904bd3b5ff
+        id: 580146960
+        PathAndIcons:
+        - ElementName: BossFight
+          ObjectType: 10
+      - name: Credits
+        guid: d6cf4e6aa4674e46829b34cd71c84c62
+        id: 2201105581
+        PathAndIcons:
+        - ElementName: Credits
+          ObjectType: 10
+      - name: Deepcave
+        guid: 8b1f2a8c4705764d9a6ca349491bd938
+        id: 252052908
+        PathAndIcons:
+        - ElementName: Deepcave
+          ObjectType: 10
+      - name: Mechacave
+        guid: 3020f24af1e6c9439e9c2e09b51b523d
+        id: 3722397652
+        PathAndIcons:
+        - ElementName: Mechacave
+          ObjectType: 10
+      - name: Speedup
+        guid: 5f7ea8c5501bcb4ea8dfe6ed695dccf5
+        id: 1221709037
+        PathAndIcons:
+        - ElementName: Speedup
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: MechaCave_Status
+      guid: 379cacb704fe4b42b792c9287c5eb297
+      id: 874694361
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: MechaCave_Status
+        ObjectType: 11
+      Path: Default Work Unit\MechaCave_Status
+      values:
+      - name: Defeat
+        guid: a715c1d8ad9b68489f36e4f77992600e
+        id: 1593864692
+        PathAndIcons:
+        - ElementName: Defeat
+          ObjectType: 10
+      - name: Start
+        guid: ff2f9a9b567c2b4c93fcf920f6b00847
+        id: 1281810935
+        PathAndIcons:
+        - ElementName: Start
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: SpeeUp_Status
+      guid: c0cec247622e4c42beb31db988c4251a
+      id: 481419134
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SpeeUp_Status
+        ObjectType: 11
+      Path: Default Work Unit\SpeeUp_Status
+      values:
+      - name: Defeat
+        guid: 1ca50158c8147845938b42ac1548e778
+        id: 1593864692
+        PathAndIcons:
+        - ElementName: Defeat
+          ObjectType: 10
+      - name: Loop
+        guid: 846184d26ad1844aa4c5904985ff152a
+        id: 691006007
+        PathAndIcons:
+        - ElementName: Loop
+          ObjectType: 10
+      - name: Start
+        guid: edf9f6aa343a604a8384f6ca3f09a7fe
+        id: 1281810935
+        PathAndIcons:
+        - ElementName: Start
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: WeaponLevel
+      guid: d10d35e16339984fae19fc502535c740
+      id: 1296044485
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: WeaponLevel
+        ObjectType: 11
+      Path: Default Work Unit\WeaponLevel
+      values:
+      - name: WLevel1
+        guid: f1bb92da1490cd43ac8a298ec12431b0
+        id: 1455657183
+        PathAndIcons:
+        - ElementName: WLevel1
+          ObjectType: 10
+      - name: WLevel2
+        guid: 2fc89a2d5e2d4c4e842cd2bff8011f14
+        id: 1455657180
+        PathAndIcons:
+        - ElementName: WLevel2
+          ObjectType: 10
+      - name: WLevel3
+        guid: 9eeec202f641ad4fa6c5adec2f668bf8
+        id: 1455657181
+        PathAndIcons:
+        - ElementName: WLevel3
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
   TriggerWwu:
   - PhysicalPath: Triggers\Default Work Unit.wwu
     ParentPhysicalPath: 
-    guid: 6e1d78bbdc792f4ba6b7074941c5f35f
+    guid: 93cc72ef9aa8a84d9463284f4428dfb5
     GuidInternal: 
-    m_lastTime: -8586312837721657061
+    m_lastTime: -8586322524606737626
     List: []
   ExpandedItems:
   - /Star Force Avalon_WwiseProject
+  - /Star Force Avalon_WwiseProject/SoundBanks
+  - /Star Force Avalon_WwiseProject/SoundBanks/Default Work Unit
   autoPopulateEnabled: 1
   CurrentPluginConfig: 

@@ -1,0 +1,279 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-2509877593703903473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Nima - Good Luck...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: b3cff7447083f04469cd9d821e271bce, type: 2}
+  text: Good Luck.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 7400000, guid: e0aa634b1603f2b43a12c4790001e655, type: 2}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-642603410221610772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Nima - Stay calm. Make use ...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: b3cff7447083f04469cd9d821e271bce, type: 2}
+  text: Stay calm. Make use of your tractor beam, it will save you down there.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 7400000, guid: fca15628496152c4698414e0d04858cf, type: 2}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03f3946add958494aae7821c4fbd8483, type: 3}
+  m_Name: DeepCave_Take1
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  lines:
+  - {fileID: -5937554735366372330, guid: 27b7d31f28d407041a9ddeb9b294b292, type: 2}
+  - {fileID: 8061600524344562983}
+  - {fileID: 8701150630345065790}
+  - {fileID: 1856693415122458324}
+  - {fileID: -642603410221610772}
+  - {fileID: 6812717206302421566}
+  - {fileID: -2509877593703903473}
+  actors:
+  - {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  - {fileID: 11400000, guid: b3cff7447083f04469cd9d821e271bce, type: 2}
+  - {fileID: 0}
+  soundEventName: Take1
+--- !u!114 &923135516143365588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 0}
+  text: 
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &1856693415122458324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Nima - My previous scans sh...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: b3cff7447083f04469cd9d821e271bce, type: 2}
+  text: My previous scans showed that the planet's inside is fairly unstable.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 7400000, guid: cbc8f0aea89d57d4eb7961b827f4dae4, type: 2}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &3086332713610311531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: 
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &5993578112315275686
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 0}
+  text: 
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &6812717206302421566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - Got it...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: Got it.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 7400000, guid: 57affd6c79db55c42ab8ab8a5b910144, type: 2}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &8061600524344562983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - The admiral's signal...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: The admiral's signal is getting stronger but I have no contact yet...
+  musicEventName: 
+  cutsceneAnimation: {fileID: 7400000, guid: 351fb796a6327e140a6fa957a08963b1, type: 2}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &8701150630345065790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - It's awfully quiet o...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: It's awfully quiet out here...
+  musicEventName: 
+  cutsceneAnimation: {fileID: 7400000, guid: 5c2a49d1482a6ce408693584e2a24c42, type: 2}
+  actorAnimation: {fileID: 0}
+  time: -1

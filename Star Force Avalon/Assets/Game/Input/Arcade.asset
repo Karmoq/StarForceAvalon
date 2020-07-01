@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be3397df3acc654429fe6042f2646a91, type: 3}
+  m_Name: Arcade
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  horizontalAxisName: Player 1 Horizontal
+  horizontalAxisNameAlt: Player 1 Horizontal Alt
+  verticalAxisName: Player 1 Vertical
+  verticalAxisNameAlt: Player 1 Vertical Alt
+  shootButton: Player 1 Shoot
+  tractorButton: Player 1 Tractor
+  continueButton: Player 1 Continue
+  switchWeaponAxis: Player 1 Weapon Axis
+  switchFormationAxis: Player 1 Formation Axis
+  rightKey: 275
+  leftKey: 276
+  upKey: 273
+  downKey: 274
+  shootKey: 98
+  nextWeaponKey: 122
+  prevWeaponKey: 109
+  tractorKey: 101
+  nextFormationKey: 99
+  prevFormationKey: 120
+  continueKey: 104

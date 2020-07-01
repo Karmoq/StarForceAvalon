@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 9875d8bc0fdb28044b605aee69043b93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3490237157599470410
+    second: chiyori_indexed_spritesheet_0
+  - first:
+      213: 1395793441023443353
+    second: chiyori_indexed_spritesheet_1
+  - first:
+      213: -4144054227751437744
+    second: chiyori_indexed_spritesheet_2
+  - first:
+      213: -5019499149251135065
+    second: chiyori_indexed_spritesheet_3
+  - first:
+      213: 8480399727586057725
+    second: chiyori_indexed_spritesheet_4
+  - first:
+      213: 3304639280802861414
+    second: chiyori_indexed_spritesheet_5
+  - first:
+      213: 6396617996206189677
+    second: chiyori_indexed_spritesheet_6
+  - first:
+      213: -7640292263978901515
+    second: chiyori_indexed_spritesheet_7
+  - first:
+      213: -2295715393368965078
+    second: chiyori_indexed_spritesheet_8
+  - first:
+      213: 5727351370251021901
+    second: chiyori_indexed_spritesheet_9
+  - first:
+      213: 1586145351598354905
+    second: chiyori_indexed_spritesheet_10
+  - first:
+      213: -5383039537471198635
+    second: chiyori_indexed_spritesheet_11
+  - first:
+      213: 1458584352348760995
+    second: chiyori_indexed_spritesheet_12
+  - first:
+      213: 3460765597964017787
+    second: chiyori_indexed_spritesheet_13
+  - first:
+      213: -7313289608582902646
+    second: chiyori_indexed_spritesheet_14
+  - first:
+      213: 368994656799449881
+    second: chiyori_indexed_spritesheet_15
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 133
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc1735a22febe5746a76e594808de047
+      internalID: 3490237157599470410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 133
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89110f30ac2927e408454743eaef964c
+      internalID: 1395793441023443353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 133
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d951611f842dba488dcab319c9c100e
+      internalID: -4144054227751437744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 133
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce4ff904f06c1040a84c10467dee714
+      internalID: -5019499149251135065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 133
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f104833115a794087760b7744f534c
+      internalID: 8480399727586057725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 133
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ccb80a8bd15f4f4c9996be6dfc363a3
+      internalID: 3304639280802861414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b5d8c963afa0eb44a1a1da5dafbdfbd
+      internalID: 6396617996206189677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e963ae63ec51134785b557a038200a9
+      internalID: -7640292263978901515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b28650667760f44b3ed80e3196448b
+      internalID: -2295715393368965078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 203979fd1a73b4843aaa2665be710837
+      internalID: 5727351370251021901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21543e368fdfd0d41a0536047717e9c6
+      internalID: 1586145351598354905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 70
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab883205064067e41aa2ee2fe3657d8d
+      internalID: -5383039537471198635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 7
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c5e931a10f63544090a9313106e9d10
+      internalID: 1458584352348760995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 7
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd540a678edc734087f3c736809dc22
+      internalID: 3460765597964017787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 7
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08fcea00f4a79e3488c6d9a6d901625b
+      internalID: -7313289608582902646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chiyori_indexed_spritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 7
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b27c3fd8e48ef6489c4b5f83b80cdf4
+      internalID: 368994656799449881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: d7f4aecf862c5c047b5c809d745e05e9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

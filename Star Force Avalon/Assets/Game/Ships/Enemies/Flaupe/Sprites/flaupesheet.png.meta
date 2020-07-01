@@ -1,0 +1,1648 @@
+fileFormatVersion: 2
+guid: 3b48ae1cf76185c4bbea6c3f9f2f9350
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6104425674744650580
+    second: flaupesheet_0
+  - first:
+      213: 6873069826426408455
+    second: flaupesheet_1
+  - first:
+      213: 6243909492727343534
+    second: flaupesheet_2
+  - first:
+      213: -1248932900576569152
+    second: flaupesheet_3
+  - first:
+      213: 4901409762773256807
+    second: flaupesheet_4
+  - first:
+      213: 8242298715459207337
+    second: flaupesheet_5
+  - first:
+      213: 7615171405012675931
+    second: flaupesheet_6
+  - first:
+      213: 2303269074933239665
+    second: flaupesheet_7
+  - first:
+      213: -7885315116825113207
+    second: flaupesheet_8
+  - first:
+      213: -8214947994795354648
+    second: flaupesheet_9
+  - first:
+      213: 4999149730109031077
+    second: flaupesheet_10
+  - first:
+      213: 140511955689913919
+    second: flaupesheet_11
+  - first:
+      213: -4735845648432929732
+    second: flaupesheet_12
+  - first:
+      213: -7440747477841321846
+    second: flaupesheet_13
+  - first:
+      213: -7852599805852321316
+    second: flaupesheet_14
+  - first:
+      213: -8711378328718534567
+    second: flaupesheet_15
+  - first:
+      213: 8699893763107117290
+    second: flaupesheet_16
+  - first:
+      213: 4016844226610683479
+    second: flaupesheet_17
+  - first:
+      213: -8429510952288282240
+    second: flaupesheet_18
+  - first:
+      213: -4735660362307655757
+    second: flaupesheet_19
+  - first:
+      213: 8294933206774641602
+    second: flaupesheet_20
+  - first:
+      213: 8736796563274331427
+    second: flaupesheet_21
+  - first:
+      213: -5722694088312229624
+    second: flaupesheet_22
+  - first:
+      213: 557055898006678230
+    second: flaupesheet_23
+  - first:
+      213: -5289159076663767103
+    second: flaupesheet_24
+  - first:
+      213: -3156982417991350010
+    second: flaupesheet_25
+  - first:
+      213: 6333341673202148429
+    second: flaupesheet_26
+  - first:
+      213: -7483046700487484107
+    second: flaupesheet_27
+  - first:
+      213: -1867123050197660039
+    second: flaupesheet_28
+  - first:
+      213: 8732299281905256724
+    second: flaupesheet_29
+  - first:
+      213: -178997320901270997
+    second: flaupesheet_30
+  - first:
+      213: 3255392244337373688
+    second: flaupesheet_31
+  - first:
+      213: 8710652979049191710
+    second: flaupesheet_32
+  - first:
+      213: 5260702270470311816
+    second: flaupesheet_33
+  - first:
+      213: 7631827264746687420
+    second: flaupesheet_34
+  - first:
+      213: 481567209636625906
+    second: flaupesheet_35
+  - first:
+      213: -6653440783542653265
+    second: flaupesheet_36
+  - first:
+      213: -4064397375656755991
+    second: flaupesheet_37
+  - first:
+      213: -2509612842667991492
+    second: flaupesheet_38
+  - first:
+      213: 5752508171840286949
+    second: flaupesheet_39
+  - first:
+      213: 5900734494227546683
+    second: flaupesheet_40
+  - first:
+      213: -7096761943653818724
+    second: flaupesheet_41
+  - first:
+      213: 3981674887205279570
+    second: flaupesheet_42
+  - first:
+      213: 5167557745646200890
+    second: flaupesheet_43
+  - first:
+      213: -5138208030806248638
+    second: flaupesheet_44
+  - first:
+      213: 8267181801123300648
+    second: flaupesheet_45
+  - first:
+      213: -2374384587572674487
+    second: flaupesheet_46
+  - first:
+      213: -8424770231680208775
+    second: flaupesheet_47
+  - first:
+      213: 5908908824269332997
+    second: flaupesheet_48
+  - first:
+      213: 3769621026589987611
+    second: flaupesheet_49
+  - first:
+      213: 2610280410039776383
+    second: flaupesheet_50
+  - first:
+      213: -4434624270208382473
+    second: flaupesheet_51
+  - first:
+      213: 6817207512344402776
+    second: flaupesheet_52
+  - first:
+      213: -431620159512683225
+    second: flaupesheet_53
+  - first:
+      213: -7991117637499701373
+    second: flaupesheet_54
+  - first:
+      213: -7238341234941417745
+    second: flaupesheet_55
+  - first:
+      213: 4337770146222217653
+    second: flaupesheet_56
+  - first:
+      213: 44824545851723130
+    second: flaupesheet_57
+  - first:
+      213: -8025948363486298085
+    second: flaupesheet_58
+  - first:
+      213: -9208234282329673057
+    second: flaupesheet_59
+  - first:
+      213: -5662360833089570325
+    second: flaupesheet_60
+  - first:
+      213: -3334402380461803345
+    second: flaupesheet_61
+  - first:
+      213: -8373359457370150246
+    second: flaupesheet_62
+  - first:
+      213: -8658635749473842662
+    second: flaupesheet_63
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flaupesheet_0
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 492
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6340d7f707cf56644be294953527c8e4
+      internalID: -6104425674744650580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_1
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 492
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc4f28847f71a4f4092bc8c781b1ed5f
+      internalID: 6873069826426408455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_2
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 492
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74554347300694e4eb9ffbf5b6fdce7e
+      internalID: 6243909492727343534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_3
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 492
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb17d7bb089c65248bfa44af4e3193a4
+      internalID: -1248932900576569152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_4
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 460
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b8605c53db82c4bb4c893d95654e71
+      internalID: 4901409762773256807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_5
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 460
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aeae1ba70cf51f41806946d0b281448
+      internalID: 8242298715459207337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_6
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 460
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d38c26dce00014945b8d9256496a37e1
+      internalID: 7615171405012675931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_7
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 460
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79776688eed0c4a49a685ecb0be8de38
+      internalID: 2303269074933239665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_8
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 428
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0067a580442115c439041186afb818c1
+      internalID: -7885315116825113207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_9
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 428
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc6cd7906b86404a9490de104d5efa0
+      internalID: -8214947994795354648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_10
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 428
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68d386cc420a01e48bcdcdb341c6dbc4
+      internalID: 4999149730109031077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_11
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 428
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26066f2f1608789448fbacd3147547c5
+      internalID: 140511955689913919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_12
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 396
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8797ceacfb2c0004b9a47e4f168af446
+      internalID: -4735845648432929732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_13
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 396
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39d4a89231557d145844d52012950d63
+      internalID: -7440747477841321846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_14
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 396
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f057a3c7ea829bf47bd543bf83f02fc3
+      internalID: -7852599805852321316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_15
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 396
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd972ba38a9c6cd48b26830ccba86e23
+      internalID: -8711378328718534567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_16
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 364
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a0681b25254b745b8612ec25b1a353
+      internalID: 8699893763107117290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_17
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 364
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03fde3ac48dee89498e5d4e32698fb17
+      internalID: 4016844226610683479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_18
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 364
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 247d64d75668b8e4c8d4ba902138b4e1
+      internalID: -8429510952288282240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_19
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 364
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8977fcdbb302bb4cad60e8065b5ca7e
+      internalID: -4735660362307655757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_20
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 332
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78844ff50799d3740be6cc55cb915e83
+      internalID: 8294933206774641602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_21
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 332
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe93ddf23abb4654399bcf3265014c96
+      internalID: 8736796563274331427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_22
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 332
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbef539353804d847b3b361384237d15
+      internalID: -5722694088312229624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_23
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 332
+        width: 32
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef1a00c96ce6c3c4ebf7e205fb159ed3
+      internalID: 557055898006678230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_24
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 300
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6b300f8f40becb4a8485837cd3af589
+      internalID: -5289159076663767103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_25
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 300
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215bbace2157fb7448e69269fad06e88
+      internalID: -3156982417991350010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_26
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 300
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e1349ce5c299144988dc3d02df6b9a0
+      internalID: 6333341673202148429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_27
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 300
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36250c8817228124c8c096c933564818
+      internalID: -7483046700487484107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_28
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 268
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68d116e9653cc97449a33f38b7b88841
+      internalID: -1867123050197660039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_29
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 268
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65deffb7e6bbba148bd8dbc28155ecff
+      internalID: 8732299281905256724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_30
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 268
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0b18bc81696a348af4447c106bf5ab
+      internalID: -178997320901270997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_31
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 268
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6951866f6816c747a3a73070014d5ff
+      internalID: 3255392244337373688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_32
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 236
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e2812a0cb1ca546b530e38ea3d3757
+      internalID: 8710652979049191710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_33
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 236
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08e2c235754cc2c49bd20c9cb552b7d3
+      internalID: 5260702270470311816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_34
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 236
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f12998bb144a2f418be1883d4ce814c
+      internalID: 7631827264746687420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_35
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 236
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2326b49c6d3ebeb43bb0536ef563d295
+      internalID: 481567209636625906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_36
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 204
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf9ebe223e884844e930bb30bbb6a11b
+      internalID: -6653440783542653265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_37
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 204
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c93283d5e84f1c458b5d560f2f8575d
+      internalID: -4064397375656755991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_38
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 204
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177e331ed37fc0c4fbf5531786d7eaca
+      internalID: -2509612842667991492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_39
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 204
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57ddfb4400b5b041a22b024751fdc52
+      internalID: 5752508171840286949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_40
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 172
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36e5705d1358f554c8430b0393004876
+      internalID: 5900734494227546683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_41
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 172
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da8a38406087c234a9f5fb2ff1b0594a
+      internalID: -7096761943653818724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_42
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 172
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab708664a8c0e24282dea02f74a6113
+      internalID: 3981674887205279570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_43
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 172
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5a4b524442c58549a17452bfcb312d0
+      internalID: 5167557745646200890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_44
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 140
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c7394f279102c4097eabc68a7d827f
+      internalID: -5138208030806248638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_45
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 140
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85c7cff2d8e7dc4792f6cf1d809727d
+      internalID: 8267181801123300648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_46
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 140
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c3124e80ba0c943a141780e112ae41
+      internalID: -2374384587572674487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_47
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 140
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 908613d41f529824f824b03f153028fb
+      internalID: -8424770231680208775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_48
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 108
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0330fc079f7af84688654443bdc37cf
+      internalID: 5908908824269332997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_49
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 108
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9efa2464766de34abba2cebbc7ba99e
+      internalID: 3769621026589987611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_50
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 108
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c786a71ea36094583ab230704df867
+      internalID: 2610280410039776383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_51
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 108
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf7ad90e421c3d43b8b61c9f735bd8e
+      internalID: -4434624270208382473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_52
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 76
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1adf828942d56074d9095c80784434ad
+      internalID: 6817207512344402776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_53
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 76
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0023cd73330164240a4c208568459ff8
+      internalID: -431620159512683225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_54
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 76
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8efdc976c942a41a81fccea2436f1f
+      internalID: -7991117637499701373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_55
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 76
+        width: 60
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6767a2181a12c74ca4de34a64d65b6b
+      internalID: -7238341234941417745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_56
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 44
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a6d11d0fe793849b6961d8f7e51888
+      internalID: 4337770146222217653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_57
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 44
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12a600ba4638f1341abe68504de8a83c
+      internalID: 44824545851723130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_58
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 44
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e25658b074af9bd4c8c2f9261f2ab0fb
+      internalID: -8025948363486298085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_59
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 44
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c0b9058a4972054eaec31bdfd80948d
+      internalID: -9208234282329673057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_60
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 12
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a94f6b31f6acce46b4e1c74c0f8c213
+      internalID: -5662360833089570325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_61
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 12
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f78f9ba4f28da4b9b63347cb121511
+      internalID: -3334402380461803345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_62
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 12
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84a33ad27110d384195564afbe942722
+      internalID: -8373359457370150246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flaupesheet_63
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 12
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2997344f193b254abdb93fc534836e1
+      internalID: -8658635749473842662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 0171dad948e6ae24b948fe7859de0860
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

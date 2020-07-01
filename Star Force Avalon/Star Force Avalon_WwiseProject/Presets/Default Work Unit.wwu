@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B66965D3-75E7-425B-9327-121845595155}" SchemaVersion="94">
+	<Presets>
+		<WorkUnit Name="Default Work Unit" ID="{B66965D3-75E7-425B-9327-121845595155}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="Hall_Stop_Screaming__Custom_" ID="{42395EBB-50DC-45BC-B3E7-1F278B2B95D2}" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+					<PropertyList>
+						<Property Name="DecayTime" Type="Real32" Value="5"/>
+						<Property Name="Density" Type="Real32" Value="70"/>
+						<Property Name="DryLevel" Type="Real32" Value="-3"/>
+						<Property Name="ERLevel" Type="Real32" Value="-96"/>
+						<Property Name="ERPattern" Type="int32" Value="16"/>
+						<Property Name="EnableEarlyReflections" Type="bool" Value="False"/>
+						<Property Name="Filter1Freq" Type="Real32" Value="490"/>
+						<Property Name="Filter1Gain" Type="Real32" Value="-3"/>
+						<Property Name="Filter1InsertPos" Type="int32" Value="2"/>
+						<Property Name="Filter3Freq" Type="Real32" Value="11000"/>
+						<Property Name="HFDamping" Type="Real32" Value="5"/>
+						<Property Name="PreDelay" Type="Real32" Value="50"/>
+						<Property Name="Quality" Type="int32" Value="16"/>
+						<Property Name="ReverbLevel" Type="Real32" Value="-36"/>
+						<Property Name="RoomShape" Type="Real32" Value="55"/>
+						<Property Name="RoomSize" Type="Real32" Value="100"/>
+						<Property Name="StereoWidth" Type="Real32" Value="165"/>
+					</PropertyList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Presets>
+</WwiseDocument>

@@ -1,0 +1,3393 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9125021760908457368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: eba60c19a4e3a2f4791bdbf9367e1c11, type: 2}
+  waitForDeath: 0
+--- !u!114 &-9122505843936257509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff4c937b7388eeb4a99d2be2599e64c8, type: 3}
+  m_Name: Speed Up
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  gameEventNames:
+  - Speed Up
+  conditions: []
+  sequences:
+  - {fileID: 3282809079008566450}
+  sequenceConnectorPosition: {x: 297, y: 111}
+  foldout: 0
+--- !u!114 &-9087463500126999552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: f3b586f726bb5734dbb574391d40a8ec, type: 2}
+  waitForDeath: 1
+--- !u!114 &-8779465403521459904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  seconds: 1
+--- !u!114 &-8688936180170622931
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: c1bf91558a1a3614f99e234e78fcdd7f, type: 2}
+  waitForDeath: 0
+--- !u!114 &-8384128841714980532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a4e23597b4680244a04394a36796de0, type: 3}
+  m_Name: 'Force Chunk '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  chunk: {fileID: -1862130544085421146, guid: 702e6aa9e8a5bb041b073a915c81b575, type: 2}
+  layer: 2
+--- !u!114 &-8073263261205793377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  seconds: 5.8
+--- !u!114 &-7827377719656479156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b7f5404a66a0644995fb48f3e4da95, type: 3}
+  m_Name: Set Level Speed to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  speed: 600
+  waitForLevelSpeed: 0
+--- !u!114 &-7674491519035273825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: eba60c19a4e3a2f4791bdbf9367e1c11, type: 2}
+  waitForDeath: 0
+--- !u!114 &-7665469252665705137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a4e23597b4680244a04394a36796de0, type: 3}
+  m_Name: 'Force Chunk '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  chunk: {fileID: 6780900522033540274, guid: ab05ad5b5a9fbc04dba22fd1582eb0fd, type: 2}
+  layer: 2
+--- !u!114 &-7388300771372963191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  seconds: 2
+--- !u!114 &-7266140781755401235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: 0ba302c3c239b6f488689d0e0eefe7ff, type: 2}
+  - layer: 1
+    collection: {fileID: 11400000, guid: 9103dca2227d0164aab5496f30fd65f9, type: 2}
+  waitForTransition: 1
+--- !u!114 &-7236229033510190034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: ab05ad5b5a9fbc04dba22fd1582eb0fd, type: 2}
+  - layer: 1
+    collection: {fileID: 11400000, guid: d181baccae6199140b4a9dc081139a45, type: 2}
+  - layer: 0
+    collection: {fileID: 11400000, guid: d39727545e2a20348b1bd076a05105bf, type: 2}
+  waitForTransition: 1
+--- !u!114 &-7221279777709871865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  seconds: 2
+--- !u!114 &-7112311424792969862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a4e23597b4680244a04394a36796de0, type: 3}
+  m_Name: 'Force Chunk '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  chunk: {fileID: 6904025804297721293, guid: 702e6aa9e8a5bb041b073a915c81b575, type: 2}
+  layer: 2
+--- !u!114 &-6513093297709052082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04b2215c71b2e6d4f8824598d2ddb5d2, type: 3}
+  m_Name: Trigger Admiral Event
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: admiralEvent
+      Entry: 7
+      Data: 0|StarForce.Ships.Enemies.Bosses.AdmiralEvent, Assembly-CSharp
+    - Name: type
+      Entry: 3
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+  sequence: {fileID: -4215259300242755059}
+  highlight: 0
+--- !u!114 &-6250835277354323255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47c1896d954354841a7e87210923ae6a, type: 3}
+  m_Name: 'Screen shake: 1 for 1 seconds'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  duration: 500
+  strength: 1.5
+  stopShaking: 0
+--- !u!114 &-6219617379054568869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  seconds: 2
+--- !u!114 &-6199697788029406583
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73bf5de8bfa5d3240b8ad75a523e6a43, type: 3}
+  m_Name: 'Trigger Sound Event: 0'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -4215259300242755059}
+  highlight: 0
+  eventNames: []
+  switches:
+  - name: Level_Progress
+    value: Credits
+--- !u!114 &-6001889357035911641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47c1896d954354841a7e87210923ae6a, type: 3}
+  m_Name: 'Screen shake: 1 for 1 seconds'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  duration: 2
+  strength: 2
+  stopShaking: 0
+--- !u!114 &-5948088876473239409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: 9cf41af7f58ab8141a017efbde2bc9e4, type: 2}
+  waitForTransition: 1
+--- !u!114 &-5842850558366660043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a45ffba1d1f9799489139e990281502e, type: 3}
+  m_Name: Set Level Acceleration to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  acceleration: 200
+--- !u!114 &-5840394222526302014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b7f5404a66a0644995fb48f3e4da95, type: 3}
+  m_Name: Set Level Speed to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  speed: 160
+  waitForLevelSpeed: 0
+--- !u!114 &-5791634047382153520
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 17c635b7afe581e41b1ab7518d5ff53d, type: 2}
+  waitForDeath: 0
+--- !u!114 &-5744072545125637414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: 5796058992fcc9b43bbb009cf18b7442, type: 2}
+  waitForTransition: 1
+--- !u!114 &-5622027701730317560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 929ec898c3bfd3c4e987cabd9488186a, type: 2}
+  waitForDeath: 1
+--- !u!114 &-5457513658908703540
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a45ffba1d1f9799489139e990281502e, type: 3}
+  m_Name: Set Level Acceleration to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  acceleration: 200
+--- !u!114 &-5457240698453629367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98190c5a6db62ee449be90c62bbdae41, type: 3}
+  m_Name: 'Mech Cave '
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  debug: 1
+  actions:
+  - {fileID: 2618019410936508862}
+  - {fileID: 3418903916420449178}
+  - {fileID: 2648916428016189213}
+  - {fileID: 3273309622157121755}
+  - {fileID: 4490410112528886211}
+  - {fileID: -313340144089090036}
+  - {fileID: -4432664527900816618}
+  - {fileID: 5626435837773018484}
+  - {fileID: 8262994909992824844}
+  - {fileID: -7388300771372963191}
+  - {fileID: 848048328073521979}
+  - {fileID: 8275299386262567004}
+  - {fileID: 2379770741577915180}
+  - {fileID: -2972893863665479974}
+  - {fileID: 4876218005228969694}
+  - {fileID: 4554076711133404274}
+  - {fileID: -5182456200927784300}
+  - {fileID: 2669777242680872915}
+  - {fileID: -392596232826435050}
+  - {fileID: 8388413480621917419}
+  - {fileID: 5546420473360467882}
+  - {fileID: 2590143918576624872}
+  - {fileID: 1255274892947708147}
+  - {fileID: 5798951974393382327}
+  - {fileID: 4733708285477227227}
+  - {fileID: 5934647299875324160}
+  - {fileID: -3135835941367209899}
+  triggers:
+  - {fileID: 6360068825409674452}
+  mandatoryConditions: []
+  optionalConditions: []
+  triggerConnectorPosition: {x: 323, y: 49}
+  foldout: 1
+--- !u!114 &-5330357578112360192
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -4215259300242755059}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: 75aacc4ebe63ae7408b865c7297fb6bb, type: 2}
+--- !u!114 &-5304929781222265394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf42d3a8bd565a542b909f116490247f, type: 3}
+  m_Name: Trigger Event
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 1
+  eventName: Speed Up
+--- !u!114 &-5272840266982858831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: eba60c19a4e3a2f4791bdbf9367e1c11, type: 2}
+  waitForDeath: 0
+--- !u!114 &-5228324309250385407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: c1bf91558a1a3614f99e234e78fcdd7f, type: 2}
+  waitForDeath: 0
+--- !u!114 &-5182456200927784300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: d61dce14a2626d146819b57c8c0bccb2, type: 2}
+  waitForDeath: 0
+--- !u!114 &-5162872097167929868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a4e23597b4680244a04394a36796de0, type: 3}
+  m_Name: 'Force Chunk '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  chunk: {fileID: -4570320815726942559, guid: 702e6aa9e8a5bb041b073a915c81b575, type: 2}
+  layer: 2
+--- !u!114 &-4902502393339456518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: f409bf8897cd96346a62d89448d278d4, type: 2}
+--- !u!114 &-4711793714646826327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  seconds: 4
+--- !u!114 &-4649981058785477356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff4c937b7388eeb4a99d2be2599e64c8, type: 3}
+  m_Name: Admiral Death
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  gameEventNames:
+  - Admiral Death
+  conditions: []
+  sequences:
+  - {fileID: -4215259300242755059}
+  sequenceConnectorPosition: {x: 297, y: 297}
+  foldout: 1
+--- !u!114 &-4576778801503473788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0390c7d89820a7449a968aef67f2e13a, type: 3}
+  m_Name: Trigger Stomper Event
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: stomperEvent
+      Entry: 7
+      Data: 0|StarForce.Ships.Enemies.StomperEvent, Assembly-CSharp
+    - Name: type
+      Entry: 3
+      Data: 1
+    - Name: 
+      Entry: 8
+      Data: 
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+--- !u!114 &-4432664527900816618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  seconds: 2
+--- !u!114 &-4215259300242755059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98190c5a6db62ee449be90c62bbdae41, type: 3}
+  m_Name: Admiral Death
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  debug: 0
+  actions:
+  - {fileID: -6199697788029406583}
+  - {fileID: -5330357578112360192}
+  - {fileID: -6513093297709052082}
+  - {fileID: -2714981780520691436}
+  - {fileID: -3110829042139832057}
+  - {fileID: 5072830080721836397}
+  triggers:
+  - {fileID: -4649981058785477356}
+  mandatoryConditions: []
+  optionalConditions: []
+  triggerConnectorPosition: {x: 323, y: 557}
+  foldout: 0
+--- !u!114 &-4132978068230100729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  transitions:
+  - layer: 0
+    collection: {fileID: 11400000, guid: d39727545e2a20348b1bd076a05105bf, type: 2}
+  - layer: 1
+    collection: {fileID: 11400000, guid: 67659a3311265ca489bf6e27cb0a202e, type: 2}
+  waitForTransition: 0
+--- !u!114 &-3493869938670177533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 2d6187fe5b817984a83be8e69628886c, type: 2}
+  waitForDeath: 1
+--- !u!114 &-3258040403872367271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a45ffba1d1f9799489139e990281502e, type: 3}
+  m_Name: Set Level Acceleration to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  acceleration: 100
+--- !u!114 &-3135835941367209899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf42d3a8bd565a542b909f116490247f, type: 3}
+  m_Name: Trigger Event
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  eventName: Admiral Fight
+--- !u!114 &-3111958736037995422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  seconds: 2
+--- !u!114 &-3110829042139832057
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -4215259300242755059}
+  highlight: 0
+  seconds: 1
+--- !u!114 &-3055213767213753376
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff4c937b7388eeb4a99d2be2599e64c8, type: 3}
+  m_Name: Wheee
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  gameEventNames:
+  - Level Start
+  conditions: []
+  sequences:
+  - {fileID: -2629005629393206076}
+  sequenceConnectorPosition: {x: 297, y: 6}
+  foldout: 1
+--- !u!114 &-3053378173132525881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 2ea2fa3fa0107fe4faebde4cc23ceccb, type: 2}
+  waitForDeath: 0
+--- !u!114 &-2972893863665479974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  seconds: 2
+--- !u!114 &-2894734501515348388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: 30750c2a7b4572640b5b61a6e7a1614a, type: 2}
+--- !u!114 &-2714981780520691436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47c1896d954354841a7e87210923ae6a, type: 3}
+  m_Name: 'Screen shake: 1 for 1 seconds'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -4215259300242755059}
+  highlight: 0
+  duration: 2
+  strength: 1
+  stopShaking: 0
+--- !u!114 &-2629005629393206076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98190c5a6db62ee449be90c62bbdae41, type: 3}
+  m_Name: Level Start
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  debug: 1
+  actions:
+  - {fileID: 4045360453398105730}
+  - {fileID: 7541731727381330790}
+  - {fileID: 1595660564146910827}
+  - {fileID: -3258040403872367271}
+  - {fileID: 5328938514966043498}
+  - {fileID: 5117487873142944445}
+  - {fileID: -441780027474346905}
+  - {fileID: 1531930428867479859}
+  - {fileID: -8688936180170622931}
+  - {fileID: 6168864038773594749}
+  - {fileID: 5510676280987379033}
+  - {fileID: -7674491519035273825}
+  - {fileID: 6186202840480909547}
+  - {fileID: -7266140781755401235}
+  - {fileID: 8567159946715421807}
+  - {fileID: 3017999770805745505}
+  - {fileID: 2287587856063007521}
+  - {fileID: -8779465403521459904}
+  - {fileID: -1062360528895277857}
+  - {fileID: 3309305189774957353}
+  - {fileID: -7221279777709871865}
+  - {fileID: 1436167283605622632}
+  - {fileID: -9125021760908457368}
+  - {fileID: -3493869938670177533}
+  - {fileID: -4132978068230100729}
+  - {fileID: 6312221922809364237}
+  - {fileID: -5272840266982858831}
+  - {fileID: -5304929781222265394}
+  triggers:
+  - {fileID: -3055213767213753376}
+  mandatoryConditions: []
+  optionalConditions: []
+  triggerConnectorPosition: {x: 323, y: 25}
+  foldout: 0
+--- !u!114 &-2038057781055742142
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff4c937b7388eeb4a99d2be2599e64c8, type: 3}
+  m_Name: Admiral Fight
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  gameEventNames:
+  - Admiral Fight
+  conditions: []
+  sequences:
+  - {fileID: -729429319003881525}
+  sequenceConnectorPosition: {x: 297, y: 192}
+  foldout: 1
+--- !u!114 &-1446511755552699778
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: 209098bc6f20bcc45bc09c97c40ca670, type: 2}
+--- !u!114 &-1416085375618138641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73bf5de8bfa5d3240b8ad75a523e6a43, type: 3}
+  m_Name: 'Trigger Sound Event: 0'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  eventNames:
+  - Chiyori_Hyperdrive_Stop
+  switches: []
+--- !u!114 &-1286488729764266350
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a45ffba1d1f9799489139e990281502e, type: 3}
+  m_Name: Set Level Acceleration to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  acceleration: 50
+--- !u!114 &-1062360528895277857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: eba60c19a4e3a2f4791bdbf9367e1c11, type: 2}
+  waitForDeath: 0
+--- !u!114 &-729429319003881525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98190c5a6db62ee449be90c62bbdae41, type: 3}
+  m_Name: Spawn Boss
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  debug: 0
+  actions:
+  - {fileID: -5744072545125637414}
+  - {fileID: 1805868483996804610}
+  - {fileID: 7524061438445359902}
+  - {fileID: 1940776667183964876}
+  - {fileID: 3190265817809610404}
+  - {fileID: 4718236008923728786}
+  - {fileID: 6026147603008498429}
+  - {fileID: -8073263261205793377}
+  - {fileID: -5842850558366660043}
+  - {fileID: 3686809801699824211}
+  - {fileID: -2894734501515348388}
+  - {fileID: -6001889357035911641}
+  - {fileID: -3053378173132525881}
+  - {fileID: -4902502393339456518}
+  - {fileID: 8430993492256383189}
+  triggers:
+  - {fileID: -2038057781055742142}
+  mandatoryConditions: []
+  optionalConditions: []
+  triggerConnectorPosition: {x: 323, y: 533}
+  foldout: 0
+--- !u!114 &-506994799350526921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: f76e7b8d8e699234d92ef4a5fedc2813, type: 2}
+  waitForTransition: 1
+--- !u!114 &-441780027474346905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 17c635b7afe581e41b1ab7518d5ff53d, type: 2}
+  waitForDeath: 0
+--- !u!114 &-392596232826435050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  seconds: 1
+--- !u!114 &-313340144089090036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 4b2e205f9e4e7d045bec2d17b16b875d, type: 2}
+  waitForDeath: 0
+--- !u!114 &-176066163916421961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: 4eb09176c835a804ea1c23839c22b90e, type: 2}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5222cb880d61cdd4c91cf14cd1ecc1e0, type: 3}
+  m_Name: Cave_SET.TASDatabase
+  m_EditorClassIdentifier: 
+  triggers:
+  - {fileID: -3055213767213753376}
+  - {fileID: -9122505843936257509}
+  - {fileID: 1290766304677020544}
+  - {fileID: 6360068825409674452}
+  - {fileID: -2038057781055742142}
+  - {fileID: -4649981058785477356}
+  sequences:
+  - {fileID: -2629005629393206076}
+  - {fileID: 3282809079008566450}
+  - {fileID: 2998605517360982617}
+  - {fileID: -5457240698453629367}
+  - {fileID: -729429319003881525}
+  - {fileID: -4215259300242755059}
+  groupedSequences: []
+  rootSequences:
+  - {fileID: -2629005629393206076}
+  - {fileID: -5457240698453629367}
+  - {fileID: 3282809079008566450}
+  - {fileID: 2998605517360982617}
+  - {fileID: -729429319003881525}
+  - {fileID: -4215259300242755059}
+--- !u!114 &848048328073521979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: e169be03a4bd99d4085b7c1de1dd577c, type: 2}
+  waitForDeath: 1
+--- !u!114 &1255274892947708147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 17c635b7afe581e41b1ab7518d5ff53d, type: 2}
+  waitForDeath: 0
+--- !u!114 &1290766304677020544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff4c937b7388eeb4a99d2be2599e64c8, type: 3}
+  m_Name: ' '
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  gameEventNames:
+  - Speed Up Cage
+  conditions: []
+  sequences:
+  - {fileID: 2998605517360982617}
+  sequenceConnectorPosition: {x: 297, y: 138}
+  foldout: 0
+--- !u!114 &1358501679707566423
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 17c635b7afe581e41b1ab7518d5ff53d, type: 2}
+  waitForDeath: 1
+--- !u!114 &1408547891822271552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  seconds: 2
+--- !u!114 &1436167283605622632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 116eed1756cf70447a425456ed4ad926, type: 2}
+  waitForDeath: 1
+--- !u!114 &1531930428867479859
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  seconds: 1
+--- !u!114 &1536409059206382510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a45ffba1d1f9799489139e990281502e, type: 3}
+  m_Name: Set Level Acceleration to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  acceleration: 300
+--- !u!114 &1595660564146910827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  seconds: 1
+--- !u!114 &1805868483996804610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b7f5404a66a0644995fb48f3e4da95, type: 3}
+  m_Name: Set Level Speed to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  speed: 160
+  waitForLevelSpeed: 0
+--- !u!114 &1841262508350368238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf42d3a8bd565a542b909f116490247f, type: 3}
+  m_Name: Trigger Event
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  eventName: Mech Cave
+--- !u!114 &1940776667183964876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73bf5de8bfa5d3240b8ad75a523e6a43, type: 3}
+  m_Name: 'Trigger Sound Event: 0'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  eventNames: []
+  switches:
+  - name: Level_Progress
+    value: BossFight
+--- !u!114 &2287587856063007521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 2d6187fe5b817984a83be8e69628886c, type: 2}
+  waitForDeath: 1
+--- !u!114 &2359065598249018521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: de90b2e465c96b2408bba1ebafdb8fdd, type: 2}
+  waitForTransition: 1
+--- !u!114 &2379770741577915180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 116eed1756cf70447a425456ed4ad926, type: 2}
+  waitForDeath: 0
+--- !u!114 &2590143918576624872
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: eba60c19a4e3a2f4791bdbf9367e1c11, type: 2}
+  waitForDeath: 1
+--- !u!114 &2618019410936508862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  seconds: 2
+--- !u!114 &2619365372595991303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: 239f5f6bf414bf44fa3c9270c47cf3f7, type: 2}
+--- !u!114 &2648916428016189213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: c1bf91558a1a3614f99e234e78fcdd7f, type: 2}
+  waitForDeath: 1
+--- !u!114 &2669777242680872915
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: f3b586f726bb5734dbb574391d40a8ec, type: 2}
+  waitForDeath: 0
+--- !u!114 &2998605517360982617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98190c5a6db62ee449be90c62bbdae41, type: 3}
+  m_Name: Speed Up Cage
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  debug: 0
+  actions:
+  - {fileID: -5457513658908703540}
+  - {fileID: -7112311424792969862}
+  - {fileID: -8384128841714980532}
+  - {fileID: -5162872097167929868}
+  - {fileID: 4695170530453745571}
+  - {fileID: 7737893014954594302}
+  - {fileID: -7236229033510190034}
+  - {fileID: -1416085375618138641}
+  - {fileID: 5991391916478227669}
+  - {fileID: -4711793714646826327}
+  - {fileID: 2619365372595991303}
+  - {fileID: 8297404725111963101}
+  - {fileID: 1358501679707566423}
+  - {fileID: -5228324309250385407}
+  - {fileID: 1408547891822271552}
+  - {fileID: -9087463500126999552}
+  - {fileID: -5622027701730317560}
+  - {fileID: -4576778801503473788}
+  - {fileID: -1446511755552699778}
+  - {fileID: -7665469252665705137}
+  - {fileID: -1286488729764266350}
+  - {fileID: -5840394222526302014}
+  - {fileID: 1841262508350368238}
+  triggers:
+  - {fileID: 1290766304677020544}
+  mandatoryConditions: []
+  optionalConditions: []
+  triggerConnectorPosition: {x: 323, y: 303}
+  foldout: 1
+--- !u!114 &3017999770805745505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 929ec898c3bfd3c4e987cabd9488186a, type: 2}
+  waitForDeath: 1
+--- !u!114 &3190265817809610404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 17c635b7afe581e41b1ab7518d5ff53d, type: 2}
+  waitForDeath: 0
+--- !u!114 &3273309622157121755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: 5049429fa0cdd23459d6505770bfb969, type: 2}
+--- !u!114 &3282809079008566450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98190c5a6db62ee449be90c62bbdae41, type: 3}
+  m_Name: Speed Up
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  debug: 0
+  actions:
+  - {fileID: 7172614350001681282}
+  - {fileID: -6219617379054568869}
+  - {fileID: 8699672651063299303}
+  - {fileID: 7874495297917868788}
+  - {fileID: -176066163916421961}
+  - {fileID: -506994799350526921}
+  - {fileID: 5854479566808453300}
+  - {fileID: -6250835277354323255}
+  - {fileID: 1536409059206382510}
+  - {fileID: -7827377719656479156}
+  - {fileID: -3111958736037995422}
+  - {fileID: -5791634047382153520}
+  - {fileID: -5948088876473239409}
+  - {fileID: 8324441683935968648}
+  - {fileID: 4774170280256211592}
+  - {fileID: 2359065598249018521}
+  - {fileID: 5438316478493358417}
+  - {fileID: 4584513018167210945}
+  - {fileID: 3612013484113980087}
+  - {fileID: 4855715501753912044}
+  triggers:
+  - {fileID: -9122505843936257509}
+  mandatoryConditions: []
+  optionalConditions: []
+  triggerConnectorPosition: {x: 323, y: 279}
+  foldout: 0
+--- !u!114 &3309305189774957353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: f3b586f726bb5734dbb574391d40a8ec, type: 2}
+  waitForDeath: 1
+--- !u!114 &3418903916420449178
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73bf5de8bfa5d3240b8ad75a523e6a43, type: 3}
+  m_Name: 'Trigger Sound Event: 0'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  eventNames: []
+  switches:
+  - name: Level_Progress
+    value: Mechacave
+--- !u!114 &3612013484113980087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  seconds: 1
+--- !u!114 &3686809801699824211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b7f5404a66a0644995fb48f3e4da95, type: 3}
+  m_Name: Set Level Speed to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  speed: 0
+  waitForLevelSpeed: 0
+--- !u!114 &4045360453398105730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b7f5404a66a0644995fb48f3e4da95, type: 3}
+  m_Name: Set Level Speed to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  speed: 50
+  waitForLevelSpeed: 0
+--- !u!114 &4490410112528886211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  seconds: 1
+--- !u!114 &4554076711133404274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: cb9bea0ac7f6f3f4b8d98e425974f6b7, type: 2}
+  waitForDeath: 1
+--- !u!114 &4584513018167210945
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: f011ca6fe375a56429421815fb9fe7e4, type: 2}
+  waitForTransition: 1
+--- !u!114 &4695170530453745571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  seconds: 1
+--- !u!114 &4718236008923728786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  seconds: 10
+--- !u!114 &4733708285477227227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  seconds: 1
+--- !u!114 &4774170280256211592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: c1bf91558a1a3614f99e234e78fcdd7f, type: 2}
+  waitForDeath: 0
+--- !u!114 &4855715501753912044
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf42d3a8bd565a542b909f116490247f, type: 3}
+  m_Name: Trigger Event
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 1
+  eventName: Speed Up Cage
+--- !u!114 &4876218005228969694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: c1bf91558a1a3614f99e234e78fcdd7f, type: 2}
+  waitForDeath: 0
+--- !u!114 &5072830080721836397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f16ccb4c38e8c4ab4e24b8dda63e38, type: 3}
+  m_Name: Trigger GameEvent
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -4215259300242755059}
+  highlight: 0
+  flowEvent: 3
+--- !u!114 &5117487873142944445
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  seconds: 1
+--- !u!114 &5328938514966043498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02b7f5404a66a0644995fb48f3e4da95, type: 3}
+  m_Name: Set Level Speed to 0
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  speed: 180
+  waitForLevelSpeed: 0
+--- !u!114 &5438316478493358417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  seconds: 2
+--- !u!114 &5510676280987379033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: cb9bea0ac7f6f3f4b8d98e425974f6b7, type: 2}
+  waitForDeath: 1
+--- !u!114 &5546420473360467882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 2d6187fe5b817984a83be8e69628886c, type: 2}
+  waitForDeath: 0
+--- !u!114 &5626435837773018484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 17c635b7afe581e41b1ab7518d5ff53d, type: 2}
+  waitForDeath: 0
+--- !u!114 &5798951974393382327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 929ec898c3bfd3c4e987cabd9488186a, type: 2}
+  waitForDeath: 1
+--- !u!114 &5854479566808453300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  transitions:
+  - layer: 0
+    collection: {fileID: 11400000, guid: d39727545e2a20348b1bd076a05105bf, type: 2}
+  waitForTransition: 0
+--- !u!114 &5934647299875324160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 2d6187fe5b817984a83be8e69628886c, type: 2}
+  waitForDeath: 1
+--- !u!114 &5991391916478227669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: eba60c19a4e3a2f4791bdbf9367e1c11, type: 2}
+  waitForDeath: 0
+--- !u!114 &6026147603008498429
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a4e23597b4680244a04394a36796de0, type: 3}
+  m_Name: 'Force Chunk '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  chunk: {fileID: 5987739394531234864, guid: 7841994400be7544cbc7f4f9b000dd74, type: 2}
+  layer: 2
+--- !u!114 &6168864038773594749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  seconds: 2
+--- !u!114 &6186202840480909547
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: c1bf91558a1a3614f99e234e78fcdd7f, type: 2}
+  waitForDeath: 0
+--- !u!114 &6312221922809364237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: d61dce14a2626d146819b57c8c0bccb2, type: 2}
+  waitForDeath: 0
+--- !u!114 &6360068825409674452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ff4c937b7388eeb4a99d2be2599e64c8, type: 3}
+  m_Name: Mech Cave
+  m_EditorClassIdentifier: 
+  database: {fileID: 11400000}
+  gameEventNames:
+  - Mech Cave
+  conditions: []
+  sequences:
+  - {fileID: -5457240698453629367}
+  sequenceConnectorPosition: {x: 297, y: 165}
+  foldout: 0
+--- !u!114 &7172614350001681282
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c6607ecde0bba44a466a0c458a969d, type: 3}
+  m_Name: Trigger Transition
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  transitions:
+  - layer: 2
+    collection: {fileID: 11400000, guid: cc2d2d4bf5680764a9a4d1b06792ab57, type: 2}
+  waitForTransition: 1
+--- !u!114 &7524061438445359902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+  seconds: 2
+--- !u!114 &7541731727381330790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bd761f3f71572c4ebd8089bc9b0351e, type: 3}
+  m_Name: 'Set Dialogue: '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  dialogue: {fileID: 11400000, guid: fc59a000c55422f448aa2d37bd82a5e4, type: 2}
+--- !u!114 &7737893014954594302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47c1896d954354841a7e87210923ae6a, type: 3}
+  m_Name: 'Screen shake: 1 for 1 seconds'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  duration: 0
+  strength: 0
+  stopShaking: 1
+--- !u!114 &7874495297917868788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  seconds: 5
+--- !u!114 &8262994909992824844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: d61dce14a2626d146819b57c8c0bccb2, type: 2}
+  waitForDeath: 0
+--- !u!114 &8275299386262567004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: d61dce14a2626d146819b57c8c0bccb2, type: 2}
+  waitForDeath: 0
+--- !u!114 &8297404725111963101
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 2998605517360982617}
+  highlight: 0
+  seconds: 1
+--- !u!114 &8324441683935968648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2bad98258108c0041a508b29bb2c6f8b, type: 3}
+  m_Name: Wait for 1 seconds
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  seconds: 2
+--- !u!114 &8388413480621917419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -5457240698453629367}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: e169be03a4bd99d4085b7c1de1dd577c, type: 2}
+  waitForDeath: 1
+--- !u!114 &8430993492256383189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04b2215c71b2e6d4f8824598d2ddb5d2, type: 3}
+  m_Name: Trigger Admiral Event
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: admiralEvent
+      Entry: 7
+      Data: 0|StarForce.Ships.Enemies.Bosses.AdmiralEvent, Assembly-CSharp
+    - Name: type
+      Entry: 3
+      Data: 0
+    - Name: 
+      Entry: 8
+      Data: 
+  sequence: {fileID: -729429319003881525}
+  highlight: 0
+--- !u!114 &8567159946715421807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584ed70d82cb5b74eac19f96ac720dac, type: 3}
+  m_Name: 'Spawn '
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: -2629005629393206076}
+  highlight: 0
+  encounter: {fileID: 11400000, guid: 17c635b7afe581e41b1ab7518d5ff53d, type: 2}
+  waitForDeath: 0
+--- !u!114 &8699672651063299303
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73bf5de8bfa5d3240b8ad75a523e6a43, type: 3}
+  m_Name: 'Trigger Sound Event: 0'
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  sequence: {fileID: 3282809079008566450}
+  highlight: 0
+  eventNames: []
+  switches:
+  - name: Level_Progress
+    value: Speedup

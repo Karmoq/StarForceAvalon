@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb60b59fb0cf3754cb3939cb32c52132, type: 3}
+  m_Name: TractorBeamChargeup
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: 1406054408132256591, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -6083391762135034125, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -6063538584097519044, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -2056090711936362208, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -7025666924698251969, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: 4287003409540766157, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -5643564248441108241, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: 2739986681265942240, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: 599147423020381166, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -3906048840674649099, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: 266011684159657513, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  - {fileID: -4680507724340026078, guid: 6599ec1698ad0be4d82108a9cf181b57, type: 3}
+  frameRate: 10
+  loop: 0

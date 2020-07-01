@@ -1,0 +1,904 @@
+fileFormatVersion: 2
+guid: 7256f9bb7b060bc47b080c2761cc691c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 296818679866329635
+    second: Admiral_UpperLeg
+  - first:
+      213: -1408558348913052708
+    second: Admiral_LowerLeg
+  - first:
+      213: -8556015721692580658
+    second: Admiral_LowerLeg_Hinge_Destroyed
+  - first:
+      213: -9085130246945900164
+    second: Admiral_LowerLeg_Hinge_Active
+  - first:
+      213: 81178255610954449
+    second: Admiral_UpperLeg_Hinge_Destroyed
+  - first:
+      213: 6367235114414495369
+    second: Admiral_UpperLeg_Hinge_Active
+  - first:
+      213: -1702163774565610434
+    second: Admiral_UpperLegShield_2
+  - first:
+      213: 4088827375556446582
+    second: Admiral_UpperLegShield_0
+  - first:
+      213: 1555139141518649510
+    second: Admiral_LowerLegShield_1
+  - first:
+      213: 3706652538070083020
+    second: Admiral_LowerLegShield_2
+  - first:
+      213: -2388442453279196557
+    second: Admiral_UpperLegShield_0
+  - first:
+      213: 1555139141518649510
+    second: Admiral_UpperLegShield_1
+  - first:
+      213: -9105355954641277433
+    second: Admiral_UpperLegShield_Hinge_Active
+  - first:
+      213: -5542406410349633682
+    second: Admiral_LowerLegShield_Hinge_Active
+  - first:
+      213: 3759309278705347445
+    second: Admiral_LowerLegShield_Hinge_Destroyed
+  - first:
+      213: -5454594059136927434
+    second: Admiral_UpperLegShield_Hinge_Destroyed
+  - first:
+      213: 8843376703067119759
+    second: Admiral_Core_0
+  - first:
+      213: 8758824447340724596
+    second: Admiral_Core_1
+  - first:
+      213: 4865682513226142508
+    second: Admiral_Core_2
+  - first:
+      213: 8560013202332327762
+    second: Admiral_CoreShield_Active
+  - first:
+      213: 3717085797433919756
+    second: Admiral_CoreShield_Destroyed
+  - first:
+      213: -2992214239810412551
+    second: Admiral_UpperCoreShieldHinge_Active
+  - first:
+      213: -3521916803668166560
+    second: Admiral_UpperCoreShieldHinge_Destroyed
+  - first:
+      213: -573283878183325142
+    second: Admiral_UpperCoreShieldHinge_Inactive
+  - first:
+      213: 3765794174682197329
+    second: Admiral_LowerCoreShieldHinge_Inactive
+  - first:
+      213: -1543262067366040069
+    second: Admiral_LowerCoreShieldHinge_Active
+  - first:
+      213: -4667438010285420274
+    second: Admiral_LowerCoreShieldHinge_Destroyed
+  - first:
+      213: -8985266332525214374
+    second: Admiral_UpperLaser_0
+  - first:
+      213: -7504066997270757231
+    second: Admiral_UpperLaser_1
+  - first:
+      213: 8356239750661633251
+    second: Admiral_UpperLaser_2
+  - first:
+      213: -7688327534195750211
+    second: Admiral_LowerLaser_0
+  - first:
+      213: 3518546346132505034
+    second: Admiral_LowerLaser_1
+  - first:
+      213: 4582978452181236597
+    second: Admiral_LowerLaser_2
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Admiral_UpperLeg
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 177
+        width: 260
+        height: 74
+      alignment: 9
+      pivot: {x: 0.60239416, y: 0.22501208}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c184ac91158ee3499a87044831c7a7c
+      internalID: 296818679866329635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLeg
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 20
+        width: 260
+        height: 74
+      alignment: 9
+      pivot: {x: 0.6006467, y: 0.76513857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64162deea2b5314380dd19b3b5a688d
+      internalID: -1408558348913052708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLeg_Hinge_Destroyed
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 110
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3e542c3239de094e86a9434e49773bd
+      internalID: -8556015721692580658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLeg_Hinge_Active
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 110
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f420b14abab35d9499c61ca4796ed647
+      internalID: -9085130246945900164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLeg_Hinge_Destroyed
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 142
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9f205a15c6938744b28f2097aa08710
+      internalID: 81178255610954449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLeg_Hinge_Active
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 142
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85dc5967b3a0aee4aa1f15f562045b5a
+      internalID: 6367235114414495369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLegShield_2
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 135
+        width: 41
+        height: 95
+      alignment: 9
+      pivot: {x: 0.28550756, y: 0.77226436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91411792f91133c44877526f20ff9eff
+      internalID: -1702163774565610434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLegShield_0
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 100
+        width: 86
+        height: 33
+      alignment: 9
+      pivot: {x: 0.25581396, y: 0.5151515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01696140f6a4710439228940e0e22b3c
+      internalID: 4088827375556446582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLegShield_1
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 179
+        width: 72
+        height: 66
+      alignment: 9
+      pivot: {x: 0.26845253, y: 0.30879766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d5cd0103ee58f44993a8480b9ca8820
+      internalID: 1555139141518649510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLegShield_2
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 44
+        width: 41
+        height: 91
+      alignment: 9
+      pivot: {x: 0.2867387, y: 0.22443642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4cebc7c3770da4a8f53335ee8fdc93
+      internalID: 3706652538070083020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLegShield_0
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 138
+        width: 86
+        height: 33
+      alignment: 9
+      pivot: {x: 0.25380868, y: 0.46708354}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c35ebc782c6a2b46b4e4ed4936caa04
+      internalID: -2388442453279196557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLegShield_1
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 24
+        width: 72
+        height: 66
+      alignment: 9
+      pivot: {x: 0.27552032, y: 0.6820002}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28e912061360a8f4190d52aa8824c30f
+      internalID: 1555139141518649510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLegShield_Hinge_Active
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 188
+        width: 26
+        height: 36
+      alignment: 9
+      pivot: {x: 0.4615385, y: 0.5833333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 960435010243c3246b04cde48503c86a
+      internalID: -9105355954641277433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLegShield_Hinge_Active
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 229
+        width: 26
+        height: 37
+      alignment: 9
+      pivot: {x: 0.4615385, y: 0.4054054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47f9ba9bd5d041f47bc9b1d114d46ee1
+      internalID: -5542406410349633682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLegShield_Hinge_Destroyed
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 229
+        width: 26
+        height: 37
+      alignment: 9
+      pivot: {x: 0.4615385, y: 0.4054054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e620d6edac34d4e4f86455f5fc7c2ad5
+      internalID: 3759309278705347445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLegShield_Hinge_Destroyed
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 188
+        width: 26
+        height: 36
+      alignment: 9
+      pivot: {x: 0.4615385, y: 0.6111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad010e392162c0d498037524a49ef8ea
+      internalID: -5454594059136927434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_Core_0
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 119
+        width: 100
+        height: 76
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c42ed4752ca9ba478b3b7fe5ae6a93c
+      internalID: 8843376703067119759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_Core_1
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 113
+        width: 100
+        height: 88
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31ccf269584adf4f9328a970ed6787e
+      internalID: 8758824447340724596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_Core_2
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 110
+        width: 100
+        height: 94
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba96dc7bae5383f4f85e0a565997904e
+      internalID: 4865682513226142508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_CoreShield_Active
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 206
+        width: 37
+        height: 64
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 155129c4cbad00148ad04cd2ad9af708
+      internalID: 8560013202332327762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_CoreShield_Destroyed
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 206
+        width: 37
+        height: 64
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100150ad7ba36de4bacede106b634c54
+      internalID: 3717085797433919756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperCoreShieldHinge_Active
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 212
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 577ef3ff88547e344934c5f9ec4518b6
+      internalID: -2992214239810412551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperCoreShieldHinge_Destroyed
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 212
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12702539326928848ab68965acb6e559
+      internalID: -3521916803668166560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperCoreShieldHinge_Inactive
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 212
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 038ca5af005cea34e985723bc83fc7cb
+      internalID: -573283878183325142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerCoreShieldHinge_Inactive
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 246
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfd0dfb1bb4562f4cb41a105527eb051
+      internalID: 3765794174682197329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerCoreShieldHinge_Active
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 246
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aedad6277f443c45b3aa2736158960a
+      internalID: -1543262067366040069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerCoreShieldHinge_Destroyed
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 246
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5de1a682df2f1347a26226c1b441f54
+      internalID: -4667438010285420274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLaser_0
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 60
+        width: 87
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7203c656ee701b7459bf6df0910845ad
+      internalID: -8985266332525214374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLaser_1
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 60
+        width: 87
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e02d702038b76d499ea30d1d9dd5030
+      internalID: -7504066997270757231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_UpperLaser_2
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 60
+        width: 87
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01d984d85aca0174e9d8235971ec4ed5
+      internalID: 8356239750661633251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLaser_0
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 16
+        width: 87
+        height: 33
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8aae842ff2d244ea151a3123481b85
+      internalID: -7688327534195750211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLaser_1
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 13
+        width: 87
+        height: 36
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d50182215fd02e4f8c97423967a3e48
+      internalID: 3518546346132505034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Admiral_LowerLaser_2
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 11
+        width: 87
+        height: 38
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 654b87cbb1f0f2e469c0ae7bc828af8c
+      internalID: 4582978452181236597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 8a1205d0f6a39cb40a8162cecc6b92b8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

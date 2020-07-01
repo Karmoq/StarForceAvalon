@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{FD643D56-DFB5-476C-A874-B8B0871C3D7E}" SchemaVersion="94">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{FD643D56-DFB5-476C-A874-B8B0871C3D7E}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Tractor_Energy" ID="{BE20629A-CE87-4A89-9DAE-7F6216744300}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="100"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SpeedUp_Intro_Layer1" ID="{5AC18455-9EDD-4325-910D-B8BEE0E5A50C}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Speedup_Intro_Layer2" ID="{BDB9AFAA-5197-42FA-A081-BF1E654BB7D9}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SpeedUp_Intro_Layer3" ID="{B4CBBDF8-999F-4FA8-B34A-0CF95080629B}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Music_Filter" ID="{D27F34A9-6497-413D-965E-17F872552C63}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Music_Volume" ID="{FBA2BE5D-75D8-447B-AA57-BE0C667D4CD2}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="66"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="SFX_Volume" ID="{692158A0-C12E-4217-9786-BB3966F776AF}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="66"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Dialogue_Volume" ID="{4BBC865D-3A85-49B9-A4A4-874D997BC184}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="66"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Dialogue_Leveling" ID="{E7A4704A-B1EE-40D1-A271-349317B18DDB}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="100"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Cancer" ID="{1DA3F2DA-6D55-469E-9A68-7D1944A47F28}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Player_Health" ID="{DD9109FC-B50E-42F4-8069-90314857F8DC}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="5"/>
+						<Property Name="Max" Type="Real64" Value="5"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

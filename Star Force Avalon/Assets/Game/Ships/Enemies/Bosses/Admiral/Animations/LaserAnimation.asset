@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb60b59fb0cf3754cb3939cb32c52132, type: 3}
+  m_Name: LaserAnimation
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: 0}
+  - {fileID: 5463382936426219559, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 6453209179102564877, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 4107700312152285128, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -7766738011079448711, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 3672826640995023411, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 5749713478357124546, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -4138266077663036476, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -6023543128538402736, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -1496145953625699154, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -354676486287539949, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 6966321540944957317, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 5749713478357124546, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -4138266077663036476, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -6023543128538402736, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -1496145953625699154, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: -354676486287539949, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 6966321540944957317, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 5749713478357124546, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 7393335219405459030, guid: b1f553f151ab3374c876b097c4b522e1, type: 3}
+  - {fileID: 0}
+  frameRate: 10
+  loop: 0

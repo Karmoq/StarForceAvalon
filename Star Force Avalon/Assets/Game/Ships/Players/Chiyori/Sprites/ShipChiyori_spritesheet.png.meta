@@ -1,0 +1,400 @@
+fileFormatVersion: 2
+guid: 6db491bf8f8668c438436dde84b9ea0c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8016610373027700140
+    second: ShipChiyori_spritesheet_0
+  - first:
+      213: 5137996594761259512
+    second: ShipChiyori_spritesheet_1
+  - first:
+      213: -2752857857469802417
+    second: ShipChiyori_spritesheet_2
+  - first:
+      213: -4240630864897328662
+    second: ShipChiyori_spritesheet_3
+  - first:
+      213: -2726321073022869761
+    second: ShipChiyori_spritesheet_4
+  - first:
+      213: 6116431189059704478
+    second: ShipChiyori_spritesheet_5
+  - first:
+      213: 1728349499407112863
+    second: ShipChiyori_spritesheet_6
+  - first:
+      213: -6979558123095123601
+    second: ShipChiyori_spritesheet_7
+  - first:
+      213: -7910160845937205475
+    second: ShipChiyori_spritesheet_8
+  - first:
+      213: 4438580959560306494
+    second: ShipChiyori_spritesheet_9
+  - first:
+      213: -8950428985109314136
+    second: ShipChiyori_spritesheet_10
+  - first:
+      213: 2565748448410480665
+    second: ShipChiyori_spritesheet_11
+  externalObjects: {}
+  serializedVersion: 10
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: -1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  platformSettings:
+  - serializedVersion: 2
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  - serializedVersion: 2
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 16
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 571f8231fc57e4944892bfb02dae2dae
+      internalID: 8016610373027700140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 17
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49f34b4adc49f84e94f431c5a4fd536
+      internalID: 5137996594761259512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 18
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc8c7ba64eb71a743a11078e630640d5
+      internalID: -2752857857469802417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 18
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da509ba5de3b6eb4897d19fd4aea8e64
+      internalID: -4240630864897328662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 18
+        width: 39
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d10266c3451f91b4483cc4afb152e8bf
+      internalID: -2726321073022869761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 17
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8bef0e54b7d1fc44b601274670ab0d9
+      internalID: 6116431189059704478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 16
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871d9b132d14a0e4884b013e3535909f
+      internalID: 1728349499407112863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 17
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb507ac82e5ab9b4db6cb20acb9ef866
+      internalID: -6979558123095123601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 15
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6c65f31b175844c8a387cda51d6f2e
+      internalID: -7910160845937205475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 12
+        width: 39
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a4994ee41be0e43ba8438fe6a00296
+      internalID: 4438580959560306494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 15
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe37514801b71dc4aa6cc8a5f5575dd3
+      internalID: -8950428985109314136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShipChiyori_spritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 17
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3e15afaacf0a0408bb961eb11a1958
+      internalID: 2565748448410480665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: a3d7479209b8e4d45bf38164a8680af6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

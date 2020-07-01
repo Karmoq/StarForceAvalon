@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb60b59fb0cf3754cb3939cb32c52132, type: 3}
+  m_Name: ChiyoriShip
+  m_EditorClassIdentifier: 
+  sprites:
+  - {fileID: 8016610373027700140, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: 5137996594761259512, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: -2752857857469802417, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: -4240630864897328662, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: -2726321073022869761, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: 6116431189059704478, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: 1728349499407112863, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: -6979558123095123601, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: -7910160845937205475, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: 4438580959560306494, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: -8950428985109314136, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  - {fileID: 2565748448410480665, guid: 6db491bf8f8668c438436dde84b9ea0c, type: 3}
+  frameRate: 10

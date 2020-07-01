@@ -1,0 +1,194 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8912409237616259846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Nima - My screens are going...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: b3cff7447083f04469cd9d821e271bce, type: 2}
+  text: My screens are going crazy. Chiyori, what's going on?!
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-7761393700940591571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Boss Agent - ...hu-man.....
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 75a1b36f51c0da74a9c339c086877ff7, type: 2}
+  text: '...hu-man...'
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-7191620666774926401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Nima - Be Careful...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: b3cff7447083f04469cd9d821e271bce, type: 2}
+  text: Be Careful!
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &-1879623287306641407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - What the...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: What the-
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03f3946add958494aae7821c4fbd8483, type: 3}
+  m_Name: DeepCave_Take4.2_Dialogue
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  lines:
+  - {fileID: -1879623287306641407}
+  - {fileID: -8912409237616259846}
+  - {fileID: 8481254883262599348}
+  - {fileID: -7761393700940591571}
+  - {fileID: 7827557204986994606}
+  - {fileID: -7191620666774926401}
+  actors: []
+  soundEventName: Take4
+--- !u!114 &7827557204986994606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - Don't talk, just die...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: Don't talk, just die.
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
+--- !u!114 &8481254883262599348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f009294a50bba4b49ab0fc899da14031, type: 3}
+  m_Name: Chiyori - Ha! Check it out - I...
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  actor: {fileID: 11400000, guid: 26cbf28dec3f06a46ab043fefa3d3b9f, type: 2}
+  text: Ha! Check it out - It's got shields!!
+  musicEventName: 
+  cutsceneAnimation: {fileID: 0}
+  actorAnimation: {fileID: 0}
+  time: -1
